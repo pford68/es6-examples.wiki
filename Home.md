@@ -8,7 +8,7 @@
 * Others:  del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
 
 ### ``package.json``
-#### "scripts" field
+#### ``scripts`` field
 For lite-server, I add a "dev" property to "scripts."  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  More on that below.
 
 ```json
