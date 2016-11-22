@@ -8,6 +8,15 @@
 * Others:  del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
 
 ### ``package.json``
+#### "scripts" field
+For lite-server, I add a "dev" property to "scripts."  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  More on that below.
+
+```json
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "lite-server -c config/bs-config.json"
+  },
+```
 #### ``browserify`` field
 ```json
 "browserify": {
@@ -52,8 +61,8 @@ gulp.task("browserify", function(){
 
 ```
 
-### Browsersync Configuration
-Browsersync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file in the "scripts" section of package.json
+### BrowserSync Configuration
+BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file in the "scripts" section of package.json
 
 #### bs-config.json
 ```json
