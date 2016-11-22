@@ -24,5 +24,33 @@
   }
 ```
 
+### Browserify task
+Below I removed my usual folderify transform for support ``config`` on the client side.  There is no transform in the task now.  I configured the transform in package.json.
+
+```javascript
+
+// From the Browserify Gulp task file
+/*
+ Browserify task.
+
+ Fetches dependencies, and compresses the resulting JS bundle if not in debug mode.
+ */
+gulp.task("browserify", function(){
+
+    var b = browserify({
+        entries: './main.js',
+        basedir: './src/js',
+        debug: config.debug
+    });
+
+    return b.bundle()
+        .pipe(source('./src/js/main.js'))
+        .pipe(gulpif(config.debug === false, streamify(uglify())))
+        .pipe(rename("main.js"))
+        .pipe(gulp.dest('./build/js'));
+});
+
+```
+
 ## References
 * [Gulp, Browserify, and es2015 (SitePoint)](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
