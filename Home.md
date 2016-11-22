@@ -76,3 +76,4 @@ BrowserSync, which lite-server uses behind the scenes, is configured in a bs-con
 
 ## References
 * [Gulp, Browserify, and es2015 (SitePoint)](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
+* [ES6 Features](https://github.com/lukehoban/es6features)
