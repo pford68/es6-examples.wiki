@@ -52,5 +52,18 @@ gulp.task("browserify", function(){
 
 ```
 
+### Browsersync Configuration
+Browsersync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file in the "scripts" section of package.json
+
+#### bs-config.json
+```json
+{
+  "port": 9000,
+  "files": ["./src/**/*.{html,htm,css,js}"],
+  "server": { "baseDir": "./build" },
+  "browser": "google chrome"
+}
+```
+
 ## References
 * [Gulp, Browserify, and es2015 (SitePoint)](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
