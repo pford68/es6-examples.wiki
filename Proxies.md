@@ -5,9 +5,31 @@ Similarly, ES6 proxies sit between your code and an object. A proxy allows you t
 |Term|Definition|
 |:---|:---|
 |target|The original object the proxy will virtualize. This could be a JavaScript object such as the jQuery library or native objects such as arrays or even another proxies.|
-|handler|An object which implements the proxy’s behavior using|
+|handler|In short, the proxy:  an object which implements the proxy’s behavior using|
 |traps|Functions defined in the handler which provide access to the target when specific properties or methods are called.|
 
+### Example
+
+```javascript
+
+var target = {
+  a: 1,
+  b: 2,
+  c: 3
+};
+
+// Handler
+var handler = {
+
+  // Trap
+  get: function(target, name) {
+    return (
+      name in target ? target[name] : 42
+    );
+  }
+
+};
+```
 
 
 ## References
