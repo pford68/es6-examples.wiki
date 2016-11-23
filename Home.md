@@ -63,8 +63,9 @@ Then I add the following ``browserify`` field to package.json.
 ### BrowserSync Configuration
 BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file when I start lite-server.
 
-For lite-server, I add a "dev" property to "scripts" in package.json  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  More on that below.
+For lite-server, I add a "dev" property to "scripts" in package.json  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  
 
+#### ``package.json``
 ```json
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
