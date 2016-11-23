@@ -2,6 +2,7 @@ In computing terms, a proxy sits between you and the thing you are communicating
 
 Similarly, ES6 proxies sit between your code and an object. A proxy allows you to perform meta-programming operations such as intercepting a call to inspect or change an object’s property.
 
+### Terminology for ES6 Proxies
 |Term|Definition|
 |:---|:---|
 |target|The original object the proxy will virtualize. This could be a JavaScript object such as the jQuery library or native objects such as arrays or even another proxies.|
@@ -18,7 +19,7 @@ var target = {
   c: 3
 };
 
-// Handler
+
 var handler = {
 
   // Trap
