@@ -2,7 +2,7 @@
 * [Setup](#setup)
    * ES6 Requirements
       * [Required NPM Modules](#required-npm-modules)
-      * [package.json additions](#package.json)
+      * [package.json additions](#packagejson)
       * [Browserify](#browserify-task)
    * Project Requirements
       * [BrowserSync](#browsersync-configuration)
