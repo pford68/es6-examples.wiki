@@ -23,6 +23,35 @@ console.log(foo);
 // <-- Symbol(baz)
 ```
 
+## Potential Uses
+### Alternatives to constants
+
+### Unique Keys
+Using the bracket notation, we can also use symbols as property keys. 
+
+Advantages: 
+1. You can be sure that symbol-based keys will never clash, unlike string keys, which might conflict with keys for existing properties or methods of an object. 
+1. They won’t be enumerated in ``for..in`` loops, and are ignored by functions such as ``Object.keys()``, ``Object.getOwnPropertyNames()`` and ``JSON.stringify()``. 
+  * This makes them ideal for properties that you don’t want to be included when serializing an object.
+
+```javascript
+let user = {};
+let email = Symbol();
+
+user.name = 'Fred';
+user.age = 30;
+user[email] = 'fred@example.com';
+
+Object.keys(user);
+// <-- Array [ "name", "age" ]
+
+Object.getOwnPropertyNames(user);
+// <-- Array [ "name", "age" ]
+
+JSON.stringify(user);
+// <-- "{"name":"Fred","age":30}"
+```
+
 
 ## References
 * https://www.sitepoint.com/preparing-ecmascript-6-symbols-uses/
