@@ -72,6 +72,9 @@ gulp.task("browserify", function(){
 ```
 
 ### Project Requirements
+#### Other NPM Modules
+del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
+
 #### BrowserSync Configuration
 BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file in the "scripts" section of package.json
 
