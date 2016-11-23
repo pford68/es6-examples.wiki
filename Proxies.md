@@ -2,6 +2,15 @@ In computing terms, a proxy sits between you and the thing you are communicating
 
 Similarly, ES6 proxies sit between your code and an object. A proxy allows you to perform meta-programming operations such as intercepting a call to inspect or change an object’s property.
 
+
+### Support
+* Chrome 49.0+
+* Firefox 18.0+
+* Edge 13
+* Opera 36
+* Safari 10.0
+* Explorer lol!!!!!
+
 ### Terminology for ES6 Proxies
 |Term|Definition|
 |:---|:---|
@@ -32,6 +41,38 @@ var handler = {
 };
 ```
 
+
+## Full Example
+```javascript
+// proxy handler
+var inputHandler = {
+
+  set: function(target, prop, newValue) {
+
+    if (prop == 'name' && target.id) {
+
+      // update object property
+      target[prop] = newValue;
+
+      // update input field value
+      document.getElementById(target.id).value = newValue;
+
+      return true;
+    }
+    else return false;
+
+  }
+
+}
+
+// create proxy
+var myUserProxy = new Proxy(myUser, inputHandler);
+
+// set a new name
+myUserProxy.name = 'Craig';
+console.log(myUserProxy.name); // Craig
+console.log(document.getElementById('inputname').value); // Craig
+```
 
 ## References
 * [ES6 Proxies (SitePoint)](https://www.sitepoint.com/preparing-ecmascript-6-proxies/)
