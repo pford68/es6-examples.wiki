@@ -11,6 +11,9 @@ Similarly, ES6 proxies sit between your code and an object. A proxy allows you t
 * Safari 10.0
 * Explorer lol!!!!!
 
+### Babel
+Proxies cannot be compiled into ES5 code because there is no ES5 equivalent.  You need a polyfill for browsers that don't support them.
+
 ### Terminology for ES6 Proxies
 |Term|Definition|
 |:---|:---|
