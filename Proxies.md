@@ -45,8 +45,31 @@ var handler = {
 ```
 
 
-## Full Example
+## Full Example (Two-Way Data-Binding)
 ```javascript
+
+// The target:  internal state for #inputname field
+var myUser = {
+  id: 'inputname',
+  name: ''
+};
+
+// Input handler for the input field
+inputChange(myUser);
+// bind input to object
+function inputChange(myObject) {
+
+	if (!myObject || !myObject.id) return;
+
+	var input = document.getElementById(myObject.id);
+	input.addEventListener('onchange', function(e) {
+		myObject.name = input.value;
+	});
+}
+
+
+
+
 // proxy handler
 var inputHandler = {
 
