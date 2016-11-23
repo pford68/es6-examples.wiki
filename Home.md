@@ -1,24 +1,22 @@
 ## Contents
 * [Setup](#setup)
-   * ES6 Requirements
-      * [Required NPM Modules](#required-npm-modules)
-      * [package.json additions](#packagejson)
-      * [Browserify](#browserify-task)
-   * Project Requirements
-      * [BrowserSync](#browsersync-configuration)
+   * [Required NPM Modules](#npm-modules)
+   * [package.json additions](#packagejson)
+   * [Browserify](#browserify-task)
+   * [BrowserSync](#browsersync-configuration)
 * [References](#references)
 
 ## Setup
-### ES6 Requirements
-#### Required NPM Modules
+### NPM Modules
 * browserify
 * gulp
 * babelify
 * babel-preset-es2015
 * lite-server
+* Other NPM Modules:  del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
 
-#### ``package.json``
-##### ``scripts`` field
+### ``package.json``
+#### ``scripts`` field
 For lite-server, I add a "dev" property to "scripts."  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  More on that below.
 
 ```json
@@ -27,7 +25,7 @@ For lite-server, I add a "dev" property to "scripts."  Then to run the dev serve
     "dev": "lite-server -c config/bs-config.json"
   },
 ```
-##### ``browserify`` field
+#### ``browserify`` field
 ```json
 "browserify": {
     "transform": [
@@ -43,7 +41,7 @@ For lite-server, I add a "dev" property to "scripts."  Then to run the dev serve
   }
 ```
 
-#### Browserify task
+### Browserify task
 Below I removed my usual folderify transform for support ``config`` on the client side.  There is no transform in the task now.  I configured the transform in package.json.
 
 ```javascript
@@ -71,14 +69,10 @@ gulp.task("browserify", function(){
 
 ```
 
-### Project Requirements
-#### Other NPM Modules
-del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
-
-#### BrowserSync Configuration
+### BrowserSync Configuration
 BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file in the "scripts" section of package.json
 
-##### bs-config.json
+#### bs-config.json
 ```json
 {
   "port": 9000,
