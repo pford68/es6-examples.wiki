@@ -1,8 +1,7 @@
 ## Contents
 * [Setup](#setup)
    * [Required NPM Modules](#npm-modules)
-   * [package.json additions](#packagejson)
-   * [Browserify](#browserify-task)
+   * [Browserify](#browserify)
    * [BrowserSync](#browsersync-configuration)
 * [References](#references)
 
@@ -15,34 +14,9 @@
 * lite-server
 * Other NPM Modules:  del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
 
-### ``package.json``
-#### ``scripts`` field
-For lite-server, I add a "dev" property to "scripts."  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  More on that below.
 
-```json
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "lite-server -c config/bs-config.json"
-  },
-```
-#### ``browserify`` field
-```json
-"browserify": {
-    "transform": [
-      [
-        "babelify",
-        {
-          "presets": [
-            "es2015"
-          ]
-        }
-      ]
-    ]
-  }
-```
-
-### Browserify task
-Below I removed my usual folderify transform for support ``config`` on the client side.  There is no transform in the task now.  I configured the transform in package.json.
+### Browserify
+In the Browserify Gulp task, I removed my usual folderify transform for support ``config`` on the client side.  There is no transform in the task now.  I configure the transform in package.json.
 
 ```javascript
 
@@ -69,8 +43,34 @@ gulp.task("browserify", function(){
 
 ```
 
+Then I add the following ``browserify`` field to package.json.
+
+```json
+"browserify": {
+    "transform": [
+      [
+        "babelify",
+        {
+          "presets": [
+            "es2015"
+          ]
+        }
+      ]
+    ]
+  }
+```
+
 ### BrowserSync Configuration
-BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file in the "scripts" section of package.json
+BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file when I start lite-server.
+
+For lite-server, I add a "dev" property to "scripts" in package.json  Then to run the dev server, type ``npm run dev.``  Note that I point to the location of the BrowserSync configuration with the ``-c`` option.  More on that below.
+
+```json
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "lite-server -c config/bs-config.json"
+  },
+```
 
 #### bs-config.json
 ```json
