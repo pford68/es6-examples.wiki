@@ -1,9 +1,11 @@
 ## Contents
 * [Setup](#setup)
-   * [Required NPM Modules](#npm-modules)
-   * [package.json additions](#package-json)
-   * [Browserify](#browserify-task)
-   * [BrowserSync](#browsersync-configuration)
+   * ES6 Requirements
+      * [Required NPM Modules](#required-npm-modules)
+      * [package.json additions](#package.json)
+      * [Browserify](#browserify-task)
+   * Project Requirements
+      * [BrowserSync](#browsersync-configuration)
 * [References](#references)
 
 ## Setup
