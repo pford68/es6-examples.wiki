@@ -1,15 +1,21 @@
 ## Contents
 * [Setup](#setup)
+   * [Required NPM Modules](#npm-modules)
+   * [package.json additions](#package-json)
+   * [Browserify](#browserify-task)
+   * [BrowserSync](#browsersync-configuration)
 * [References](#references)
 
 ## Setup
-### NPM Modules
+### Required NPM Modules
 * browserify
 * gulp
 * babelify
 * babel-preset-es2015
 * lite-server
-* Others:  del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
+
+### Other NPM Modules
+del, gulp-if, etc. for the usual tasks in task/common.js, tasks/browserify.js, etc.
 
 ### ``package.json``
 #### ``scripts`` field
