@@ -29,7 +29,8 @@ console.log(foo);
 ### Unique Keys
 Using the bracket notation, we can also use symbols as property keys. 
 
-Advantages: 
+Advantages:
+
 1. You can be sure that symbol-based keys will never clash, unlike string keys, which might conflict with keys for existing properties or methods of an object. 
 1. They won’t be enumerated in ``for..in`` loops, and are ignored by functions such as ``Object.keys()``, ``Object.getOwnPropertyNames()`` and ``JSON.stringify()``. 
   * This makes them ideal for properties that you don’t want to be included when serializing an object.
