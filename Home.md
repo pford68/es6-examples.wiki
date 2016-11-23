@@ -58,11 +58,15 @@ For lite-server, I add a "dev" property to "scripts" in package.json  Then to ru
 ```json
 {
   "port": 9000,
-  "files": ["./src/**/*.{html,htm,css,js}"],
+  "files": ["./build/**/*.{html,htm,css,js}"],
   "server": { "baseDir": "./build" },
   "browser": "google chrome"
 }
 ```
+
+In this bs-config, we have the server serve from the ``build`` directory, and I have BrowserSync watch that directory (not ``src``) for changes.
+
+
 
 ## References
 * [Gulp, Browserify, and es2015 (SitePoint)](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
