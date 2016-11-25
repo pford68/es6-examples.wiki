@@ -69,7 +69,7 @@ function Person() {
 
 var p = new Person();
 ```
-* Note:  As the comment states, in strict mode (even before ES6), a standalone function's ``this`` would ``undefined``, unless otherwise specified.[1](#this-strict-mode)
+* Note:  As the comment states, in strict mode, a standalone function's ``this`` would ``undefined``, unless otherwise specified.[1](#this-strict-mode)  As we will see, in standalone (non-method) arrow functions, ``this`` is once again be ``window`` or the global object.
 
 In ECMAScript 3/5, this issue was fixable by assigning the value in this to a variable that could be closed over, taking advantage of closure behavior.
 
@@ -102,12 +102,13 @@ var p = new Person();
 
 ### Relation with strict mode
 
-Given that this is lexical, [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) rules with regard to this are just ignored.
+Given that this is lexical, [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) rules with regard to ``this`` are just ignored.
 
 ```javascript
 var f = () => {'use strict'; return this};
-f() === window; // or the global object
+f() === window; // or the global object....the result is TRUE.
 ```
+The rest of strict mode rules apply normally.
 
 ## References
 * https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions
