@@ -47,8 +47,15 @@ function func(randomize) {
 func(false); // 3
 ```
 
-## ``const``
 ## ``let``
+* Equivalent to a **block-scoped** version of ``var``.
+* Values are mutable.
+
+## ``const``
+* Declared constants, or variables whose values don't change.  
+* Maybe a ``final`` variable is a better description becaue objects and arrays can be declared with ``const``.
+* Block-scoped, like ``let``.
+* In fact, it is exactly like ``let`` except that its values are immutable.
 
 ## Recommendations
 * Prefer ``const``. You can use it for all variables whose values never change.
