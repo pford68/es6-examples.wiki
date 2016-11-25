@@ -99,3 +99,4 @@ console.log(tmp); // ReferenceError
 
 ## References
 * http://exploringjs.com/es6/ch_core-features.html#_from-var-to-letconst
+* https://github.com/lukehoban/es6features#let--const
