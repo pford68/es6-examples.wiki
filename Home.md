@@ -1,11 +1,11 @@
 ## Contents
-* [Setup](#setup)
+* [Project Setup](#project-setup)
    * [Required NPM Modules](#npm-modules)
    * [Browserify](#browserify)
    * [BrowserSync](#browsersync-configuration)
 * [References](#references)
 
-## Setup
+## Project Setup
 ### NPM Modules
 * browserify
 * gulp
