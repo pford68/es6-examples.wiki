@@ -6,10 +6,10 @@ A lot of the reasons for creating IIFEs have disappeared in ES6.  We no longer n
 In ES5, you had to use an IIFE if you wanted to keep a variable local:
 
 ```javascript
-(function () {  // open IIFE`
-    `var tmp = ···;`
-    `···`
-`}());  // close IIFE
+(function () {  // open IIFE
+    var tmp = ···;
+    ···
+}());  // close IIFE
 
 console.log(tmp); // ReferenceError
 ```
