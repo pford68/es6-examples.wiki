@@ -2,6 +2,11 @@
 There isn't much to this.  Just create a file and export the variables/functions/classes that you want to share with other modules/files.  Those other modules/files import the variables/functions/classes that they want to use from the imported module.
 * Modules can import other modules.
 * Imports must be top-level statements:  that is, they cannot occur within functions in a file.
+* Imports can occur anywhere within the top-level of the file: that is, they don't have to be at the beginning of the file.  
+   * Regardless of position, they are executed before other code.
+   * So the imported names will be available when needed.
+* A module does not have to export anything.  In that case, when another module imports it, the importing module (1) simply calls ``import <path-to-module>``, and (2) the code in the imported module is executed immediately on import.
+   * Do this for modules containing code that you simply want to executed, not create an API.
 
 ## Exporting
 
