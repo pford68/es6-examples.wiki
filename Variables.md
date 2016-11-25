@@ -3,6 +3,7 @@
 * [New variable declarations](#new-variable-declarations)
    * [``let``](#let)
    * [``const``](#const)
+* [From IIFEs to Blocks](#from-iifes-to-block)
 * [Recommendations](#recommendations)
 * [References](#references)
 
@@ -80,7 +81,7 @@ In ES5, you had to use a pattern called IIFE (Immediately-Invoked Function Expre
 console.log(tmp); // ReferenceError
 ```
 
-In ECMAScript 6, you can simply use a block and a let declaration (or a const declaration):
+In ECMAScript 6, you can simply use a block and a ``let`` declaration (or a ``const`` declaration):
 
 ```javascript
 {  // open block
