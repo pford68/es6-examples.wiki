@@ -86,7 +86,7 @@ function Person() {
 }
 ```
 
-An arrow function does not create its own this context, so this has the original meaning from the enclosing context. Thus the following code works as expected.
+An arrow function does not create its own this context, so ``this`` has the original meaning from the enclosing context. Thus the following code works as expected.
 
 ```javascript
 function Person(){
