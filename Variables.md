@@ -69,7 +69,7 @@ func(false); // 3
 * In fact, it is exactly like ``let`` except that its values are immutable.
 
 
-## From IIFEs to blocks
+## From IIFEs to Blocks
 In ES5, you had to use a pattern called IIFE (Immediately-Invoked Function Expression) if you wanted to restrict the scope of a variable tmp to a block:
 
 ```javascript
