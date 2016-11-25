@@ -3,7 +3,7 @@
 * [New variable declarations](#new-variable-declarations)
    * [``let``](#let)
    * [``const``](#const)
-* [From IIFEs to Blocks](#from-iifes-to-block)
+* [From IIFEs to Blocks](#from-iifes-to-blocks)
 * [Recommendations](#recommendations)
 * [References](#references)
 
