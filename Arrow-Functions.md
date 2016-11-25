@@ -1,6 +1,9 @@
 ## Contents
 * [Description](#description)
+* [Syntax](#syntax)
 * [Features](#features)
+   * [Shorter syntax](#shorter-function-syntax)
+   * [No automatic ``this``](#no-binding-of-this)
 * [Gotchas](#gotchas)
 * [References](#references)
 * [Notes](#notes)
@@ -59,7 +62,7 @@ var a3 = a.map( s => s.length );
 
 The syntax for ``a3`` is more concise.
 
-### No binding of this
+### No binding of ``this``
 
 Until arrow functions, every new function defined its own this value (a new object in case of a constructor, undefined in strict mode function calls, the context object if the function is called as an "object method", etc.). This proved to be annoying with an object-oriented style of programming.
 
