@@ -3,7 +3,7 @@
 * [Syntax](#syntax)
 * [Features](#features)
    * [Shorter syntax](#shorter-function-syntax)
-   * [No automatic ``this``](#no-binding-of-this)
+   * [No new ``this``](#no-binding-of-this)
 * [Gotchas](#gotchas)
 * [References](#references)
 * [Notes](#notes)
@@ -63,6 +63,7 @@ var a3 = a.map( s => s.length );
 The syntax for ``a3`` is more concise.
 
 ### No binding of ``this``
+Arrow functions do not create their own ``this`` referring to themselves.  Instead, they inherit ``this`` from the enclosing context.  If the arrow function is contained in another function, then within the arrow function ``this`` refers to the enclosing function.  If the arrow function is a standalone function, then within the function ``this`` refers to either the window or to the global object.  
 
 Until arrow functions, every new function defined its own this value (a new object in case of a constructor, undefined in strict mode function calls, the context object if the function is called as an "object method", etc.). This proved to be annoying with an object-oriented style of programming.
 
