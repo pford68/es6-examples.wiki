@@ -124,6 +124,18 @@ f() === window; // or the global object....the result is TRUE.
 The rest of strict mode rules apply normally.
 
 
+### Function body
+Arrow functions can have either a "concise body" or the usual "block body".
+
+In a concise body, only an expression is needed, and an implicit return is attached. In a block body, you must use an explicit return statement.
+
+```javascript
+var func = x => x * x;                  // concise syntax, implied "return"
+var func = (x, y) => { return x + y; }; // with block body, explicit "return" needed
+```
+
+
+
 ## Gotchas
 ### Returning object literals
 Keep in mind that returning object literals using the concise syntax params => {object:literal} will not work as expected:
