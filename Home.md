@@ -43,7 +43,7 @@ For lite-server, I add a "dev" property to "scripts" in package.json  Then to ru
 ```json
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "lite-server -c config/bs-config.json"
+    "dev": "lite-server -c bs-config.json"
   },
 ```
 
