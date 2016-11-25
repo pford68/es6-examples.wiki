@@ -1,5 +1,5 @@
 ## Avoid IIFEs in ES6
-A lot of the reasons for creating IIFEs previously have disappeared in ES6.  We no longer need them to create modules or to restrict the scope of variables.
+A lot of the reasons for creating IIFEs have disappeared in ES6.  We no longer need them to create modules or to restrict the scope of variables.
 
 ### Replace an IIFE with a block
 
