@@ -26,6 +26,11 @@ There isn't much to this.  Just create a file and export the variables/functions
        console.log(one, two. three);
     }
     ``` 
+    * You can then import this, assign to a variable, and use the function.
+       ```javascript
+       import destructure from '../arrays/destructuring'
+       destructure();
+       ```
 
 ## Importing
 ### Syntax
