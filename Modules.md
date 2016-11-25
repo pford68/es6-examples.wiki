@@ -1,4 +1,7 @@
 ## Creating
+There isn't much to this.  Just create a file and export the variables/functions/classes that you want to share with other modules/files.  Those other modules/files import the variables/functions/classes that they want to use from the imported module.
+* Modules can import other modules.
+* Imports must be top-level statements:  that is, they cannot occur within functions in a file.
 
 ## Exporting
 
