@@ -126,7 +126,7 @@ Instead, wrap the object literal in parentheses:
 
 ```
 var func = () => ({ foo: 1 });
-``
+```
 
 ## References
 * https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions
