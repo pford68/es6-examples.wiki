@@ -1,9 +1,9 @@
 ## Avoid IIFEs in ES6
+A lot of the reasons for creating IIFEs previously have disappeared in ES6.  We no longer need them to create modules or to restrict the scope of variables.
 
 ### Replace an IIFE with a block
 
 In ES5, you had to use an IIFE if you wanted to keep a variable local:
-
 
 ```javascript
 (function () {  // open IIFE`
@@ -74,3 +74,6 @@ import { myFunc } from 'my_module.js';
 
 myFunc(33);
 ```
+
+## References
+* http://exploringjs.com/es6/ch_callables.html#sec_iifes-in-es6
