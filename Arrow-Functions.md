@@ -43,6 +43,17 @@ var f = ([a, b] = [1, 2], {x: c} = {x: a + b}) => a + b + c;
 f();  // 6
 ```
 
+### Function body
+Arrow functions can have either a "concise body" or the usual "block body".
+
+In a concise body, only an expression is needed, and an implicit return is attached. In a block body, you must use an explicit return statement.
+
+```javascript
+var func = x => x * x;                  // concise syntax, implied "return"
+var func = (x, y) => { return x + y; }; // with block body, explicit "return" needed
+```
+
+
 ## Features
 ### Shorter function syntax
 In some functional patterns, shorter functions are welcome. Compare:
@@ -122,18 +133,6 @@ var f = () => {'use strict'; return this};
 f() === window; // or the global object....the result is TRUE.
 ```
 The rest of strict mode rules apply normally.
-
-
-### Function body
-Arrow functions can have either a "concise body" or the usual "block body".
-
-In a concise body, only an expression is needed, and an implicit return is attached. In a block body, you must use an explicit return statement.
-
-```javascript
-var func = x => x * x;                  // concise syntax, implied "return"
-var func = (x, y) => { return x + y; }; // with block body, explicit "return" needed
-```
-
 
 
 ## Gotchas
