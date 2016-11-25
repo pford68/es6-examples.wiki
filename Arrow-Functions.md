@@ -32,5 +32,23 @@ var f = ([a, b] = [1, 2], {x: c} = {x: a + b}) => a + b + c;
 f();  // 6
 ```
 
+## Shorter function syntax
+In some functional patterns, shorter functions are welcome. Compare:
+
+```javascript
+var a = [
+  "Hydrogen",
+  "Helium",
+  "Lithium",
+  "Beryllium"
+];
+
+var a2 = a.map(function(s){ return s.length });
+
+var a3 = a.map( s => s.length );
+```
+
+The syntax for ``a3`` is more concise.
+
 ## References
 * https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions
