@@ -32,7 +32,8 @@ var f = ([a, b] = [1, 2], {x: c} = {x: a + b}) => a + b + c;
 f();  // 6
 ```
 
-## Shorter function syntax
+## Features
+### Shorter function syntax
 In some functional patterns, shorter functions are welcome. Compare:
 
 ```javascript
@@ -50,7 +51,7 @@ var a3 = a.map( s => s.length );
 
 The syntax for ``a3`` is more concise.
 
-## No binding of this
+### No binding of this
 
 Until arrow functions, every new function defined its own this value (a new object in case of a constructor, undefined in strict mode function calls, the context object if the function is called as an "object method", etc.). This proved to be annoying with an object-oriented style of programming.
 
@@ -100,7 +101,7 @@ function Person(){
 var p = new Person();
 ```
 
-### Relation with strict mode
+#### Relation with strict mode
 
 Given that this is lexical, [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) rules with regard to ``this`` are just ignored.
 
