@@ -103,4 +103,5 @@ console.log(tmp); // ReferenceError
 
 ## Notes
 1. <a name="let-is-not-the-new-var"></a>For push-back on this outlook, see https://davidwalsh.name/for-and-against-let.
+
    > ``let`` improves scoping options in JS, not replaces. ``var`` is still a useful signal for variables that are used throughout the function. Having both, and using both, means scoping intent is clearer to understand and maintain and enforce. That's a big win!
