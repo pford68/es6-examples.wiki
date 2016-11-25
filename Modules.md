@@ -11,7 +11,21 @@ There isn't much to this.  Just create a file and export the variables/functions
 ## Exporting
 ### Syntax
 * Basic: ``export {name1, ...}``
+  * Example: ``export { myUserProxy };``
 * Export a default function:  ``export default function(){...}``
+  * Example: 
+    ```javascript
+    'use strict';
+
+    export default function(){
+       let myArray = ['a', 'b', 'c'];
+       let [one, two, three] = myArray;
+
+       console.log('Destructuring!!!!!');
+       console.log(myArray);
+       console.log(one, two. three);
+    }
+    ``` 
 
 ## Importing
 ### Syntax
