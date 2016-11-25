@@ -59,7 +59,7 @@ func(false); // 3
 
 ## New variable declarations
 ### ``let``
-* Equivalent to a **block-scoped** version of ``var``.
+* Equivalent to a **block-scoped** version of ``var``.  It is the new ``var``, in short.
 * Values are mutable.
 
 ### ``const``
