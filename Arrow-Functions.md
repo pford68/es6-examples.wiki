@@ -112,7 +112,8 @@ f() === window; // or the global object....the result is TRUE.
 The rest of strict mode rules apply normally.
 
 
-## Returning object literals
+## Gotchas
+### Returning object literals
 Keep in mind that returning object literals using the concise syntax params => {object:literal} will not work as expected:
 
 ```javascript
