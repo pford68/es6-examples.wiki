@@ -63,4 +63,5 @@ In this bs-config, we have the server serve from the ``build`` directory, and I 
 
 ## References
 * [Gulp, Browserify, and es2015 (SitePoint)](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
+* https://gist.github.com/danharper/3ca2273125f500429945 (Example of Gulp with Browserify and Babel)
 * [ES6 Features](https://github.com/lukehoban/es6features)
