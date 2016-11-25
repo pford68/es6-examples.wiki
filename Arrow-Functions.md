@@ -111,6 +111,23 @@ f() === window; // or the global object....the result is TRUE.
 ```
 The rest of strict mode rules apply normally.
 
+
+## Returning object literals
+Keep in mind that returning object literals using the concise syntax params => {object:literal} will not work as expected:
+
+```javascript
+var func = () => {  foo: 1  };               // Calling func() returns undefined!
+var func = () => {  foo: function() {}  };   // SyntaxError: function statement requires a name
+```
+
+This is because the code inside braces ({}) is parsed as a sequence of statements (i.e. foo is treated like a label, not a key in an object literal).
+
+Instead, wrap the object literal in parentheses:
+
+```
+var func = () => ({ foo: 1 });
+``
+
 ## References
 * https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions
 
