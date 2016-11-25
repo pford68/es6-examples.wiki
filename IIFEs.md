@@ -26,7 +26,7 @@ console.log(tmp); // ReferenceError
 ```
 
 ### Replace an IIFE with a module
-
+#### ES5 and below (old way)
 In ECMAScript 5 code that doesn’t use modules via libraries (such as RequireJS, browserify or webpack), the revealing module pattern is popular, and based on an IIFE. Its advantage is that it clearly separates between what is public and what is private:
 
 ```javascript
@@ -52,6 +52,7 @@ This module pattern produces a global variable and is used as follows:
 my_module.myFunc(33);
 ```
 
+#### ES6 (new way)
 In ECMAScript 6, modules are built in, which is why the barrier to adopting them is low:
 
 ```javascript
