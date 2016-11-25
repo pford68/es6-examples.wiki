@@ -50,5 +50,63 @@ var a3 = a.map( s => s.length );
 
 The syntax for ``a3`` is more concise.
 
+## No binding of this
+
+Until arrow functions, every new function defined its own this value (a new object in case of a constructor, undefined in strict mode function calls, the context object if the function is called as an "object method", etc.). This proved to be annoying with an object-oriented style of programming.
+
+```javascript
+function Person() {
+  // The Person() constructor defines `this` as an instance of itself.
+  this.age = 0;
+
+  setInterval(function growUp() {
+    // In non-strict mode, the growUp() function defines `this` 
+    // as the global object, which is different from the `this`
+    // defined by the Person() constructor.
+    this.age++;
+  }, 1000);
+}
+
+var p = new Person();
+```
+
+In ECMAScript 3/5, this issue was fixable by assigning the value in this to a variable that could be closed over, taking advantage of closure behavior.
+
+```javascript
+function Person() {
+  var that = this;
+  that.age = 0;
+
+  setInterval(function growUp() {
+    // The callback refers to the `that` variable of which
+    // the value is the expected object.
+    that.age++;
+  }, 1000);
+}
+```
+
+An arrow function does not create its own this context, so this has the original meaning from the enclosing context. Thus the following code works as expected.
+
+```javascript
+function Person(){
+  this.age = 0;
+
+  setInterval(() => {
+    this.age++; // |this| properly refers to the person object
+  }, 1000);
+}
+
+var p = new Person();
+```
+
+### Relation with strict mode
+
+Given that this is lexical, [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) rules with regard to this are just ignored.
+
+```javascript
+var f = () => {'use strict'; return this};
+f() === window; // or the global object
+```
+
 ## References
 * https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions
