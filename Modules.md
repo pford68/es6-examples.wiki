@@ -1,4 +1,8 @@
-TBD
+## Creating
+
+## Exporting
+
+## Importing
 
 ## References
 * http://exploringjs.com/es6/ch_modules.html
