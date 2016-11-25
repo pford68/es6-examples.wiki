@@ -16,7 +16,7 @@
 
 
 ### Browserify
-To use convery ES6 to usable JavaScript, use the Babelify transform with Browserify.  I configured the "babelify" transform in ``browserify`` field of package.json (and I removed the usual "folderify" transform from the Browserify Gulp task in this project), so the current Browserify task has no transform.
+To convert ES6 to usable JavaScript, use the Babelify transform with Browserify.  I configured the "babelify" transform in ``browserify`` field of package.json (and I removed the usual "folderify" transform from the Browserify Gulp task in this project), so the current Browserify task has no transform.
 
 ```json
 "browserify": {
@@ -29,17 +29,10 @@ To use convery ES6 to usable JavaScript, use the Babelify transform with Browser
           ]
         }
       ]
-    ],
-    "plugin": [
-      "watchify",
-      {
-        "delay": 100,
-        "ignoreWatch": ["**/node_modules/**"],
-        "poll": true
-      }
     ]
   }
 ```
+* Note: I later moved the babelify transform to tasks/browserify.js for consistency.
 
 ### BrowserSync Configuration
 BrowserSync, which lite-server uses behind the scenes, is configured in a bs-config.json file.  I point to the location of that file when I start lite-server.
