@@ -117,7 +117,7 @@ f() === window; // or the global object
    ``this`` in strict mode
    > Not only is automatic boxing a performance cost, but exposing the global object in browsers is a security hazard, because the global object provides access to functionality that "secure" JavaScript environments must restrict. Thus for a strict mode function, the specified this is not boxed into an object, and if unspecified, this will be undefined:
 
-     ```javascript
+    > ```javascript
      "use strict";
      function fun() { return this; }
      console.assert(fun() === undefined);
