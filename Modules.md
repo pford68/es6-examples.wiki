@@ -9,10 +9,13 @@ There isn't much to this.  Just create a file and export the variables/functions
    * Do this for modules containing code that you simply want to executed, not create an API.
 
 ## Exporting
+### Syntax
+* Basic: ``export {name1, ...}``
+* Export a default function:  ``export default function(){...}``
 
 ## Importing
 ### Syntax
-* Basic:  ``import {name1, ...} from "<path-to-file>"``
+* Basic: ``import {name1, ...} from "<path-to-file>"``
    * Example:  ``import {sum, square, variable, MyClass} from './MyGreatModule';``
    * The path to the imported file is relative to the current file.
 * ``import "<path-to-file>"``
