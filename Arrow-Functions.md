@@ -69,7 +69,7 @@ function Person() {
 
 var p = new Person();
 ```
-[1](#this-strict-mode)
+* Note:  As the comment states, in strict mode (even before ES6), a standalone function's ``this`` would ``undefined``, unless otherwise specified.[1](#this-strict-mode)
 
 In ECMAScript 3/5, this issue was fixable by assigning the value in this to a variable that could be closed over, taking advantage of closure behavior.
 
