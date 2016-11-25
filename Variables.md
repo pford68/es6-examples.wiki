@@ -95,8 +95,12 @@ console.log(tmp); // ReferenceError
 ## Recommendations
 * Prefer ``const``. You can use it for all variables whose values never change.
 * Otherwise, use ``let`` – for variables whose values do change.
-* Avoid ``var``.
+* Avoid ``var``.[1](#let-is-not-the-new-var)
 
 ## References
 * http://exploringjs.com/es6/ch_core-features.html#_from-var-to-letconst
 * https://github.com/lukehoban/es6features#let--const
+
+## Notes
+1. <a name="let-is-not-the-new-var"></a>For push-back on this outlook, see https://davidwalsh.name/for-and-against-let.
+   > ``let`` improves scoping options in JS, not replaces. ``var`` is still a useful signal for variables that are used throughout the function. Having both, and using both, means scoping intent is clearer to understand and maintain and enforce. That's a big win!
