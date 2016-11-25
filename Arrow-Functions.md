@@ -124,7 +124,7 @@ This is because the code inside braces ({}) is parsed as a sequence of statement
 
 Instead, wrap the object literal in parentheses:
 
-```
+```javascript
 var func = () => ({ foo: 1 });
 ```
 
