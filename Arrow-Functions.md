@@ -69,6 +69,7 @@ function Person() {
 
 var p = new Person();
 ```
+[1](#this-strict-mode)
 
 In ECMAScript 3/5, this issue was fixable by assigning the value in this to a variable that could be closed over, taking advantage of closure behavior.
 
@@ -110,3 +111,21 @@ f() === window; // or the global object
 
 ## References
 * https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+
+## Notes
+1. <a name="this-strict-mode"></a>See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode.
+   ``this`` in strict mode
+   > Not only is automatic boxing a performance cost, but exposing the global object in browsers is a security hazard, because the global object provides access to functionality that "secure" JavaScript environments must restrict. Thus for a strict mode function, the specified this is not boxed into an object, and if unspecified, this will be undefined:
+
+     ```javascript
+     "use strict";
+     function fun() { return this; }
+     console.assert(fun() === undefined);
+     console.assert(fun.call(2) === 2);
+     console.assert(fun.apply(null) === null);
+     console.assert(fun.call(undefined) === undefined);
+     console.assert(fun.bind(true)() === true);
+     ```
+
+   > That means, among other things, that in browsers it's no longer possible to reference the window object through this inside a strict mode function.
+   
