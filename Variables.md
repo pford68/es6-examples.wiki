@@ -1,3 +1,12 @@
+## Contents
+* [The problem with ``var``](#the-problem-with-var)
+* [New variable declarations](#new-variable-declarations)
+   * [``let``](#let)
+   * [``const``](#const)
+* [Recommendations](#recommendations)
+* [References](#references)
+
+
 ## The problem with ``var``
 In ES5, you declare variables via var. Such variables are function-scoped, their scopes are the innermost enclosing functions. The behavior of var is occasionally confusing. This is an example:
 
