@@ -148,7 +148,7 @@ constructor(...args) {
 
 
 ## Static members
-Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.[4](#
+Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.[4](#boxing)
 
 
 
@@ -209,9 +209,9 @@ class myDate extends Date {
 1. <a name="classes-declare-only-once"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
 1. <a name="call-super-first"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class
 1. <a name="classes-prototype-based"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class
-1.  Boxing with prototype and static methods
+1. <a name="boxing"></a>Boxing with prototype and static methods
 
-    When a static or prototype method called without an object valued "this" or with "this" as Boolean, string, number, undefined or null, Then the this value would be undefined inside the called function. Autoboxing will not happen here. The behaviour will be same even if we write the code in non strict mode.
+    When a static or prototype method is not called through an object or is called with "this" as Boolean, string, number, undefined or null, then the ``this`` value would be undefined inside the called function. Autoboxing will not occur. The behaviour will be same even if we write the code in non strict mode.
 
    ```javascript
    class Animal { 
@@ -225,8 +225,8 @@ class myDate extends Date {
 
    let obj = new Animal();
    let speak = obj.speak;
-   speak(); // undefined
+   speak(); // undefined...unlike with a prototype assignment
 
    let eat = Animal.eat;
-   eat(); // undefined
+   eat(); // undefined...expected because eat is static, but it would happen here anyway.
    ```
