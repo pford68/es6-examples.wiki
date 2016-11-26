@@ -31,6 +31,7 @@ function [name]([param1[ = defaultValue1 ][, ..., paramN[ = defaultValueN ]]]) {
     append(1); //[1]
     append(2); //[2], not [1, 2]
     ```
+* In function declarations, you **can** have parameters without defaults **after** parameters with defaults in the parameter list.  (This used to throw an error.)
 
 
 ## References
