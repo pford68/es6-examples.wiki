@@ -27,5 +27,8 @@ class SkinnedMesh extends THREE.Mesh {
 }
 ```
 
+## Static members
+Declared with the ``static`` keyword.
+
 ## References
 * https://github.com/lukehoban/es6features#classes
