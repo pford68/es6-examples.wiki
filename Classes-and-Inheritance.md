@@ -94,6 +94,23 @@ instance.bar(); // "Hello World!"
 Foo.name; // "Foo"
 ```
 
+### Named class expressions:
+If you want to refer to the current class inside the class body, you can create a named class expression. This name is only visible in the scope of the class expression itself.
+
+Example:
+```javascript
+var Foo = class NamedFoo {
+  constructor() {}
+  whoIsThere() {
+    return NamedFoo.name;
+  }
+}
+var bar = new Foo();
+bar.whoIsThere(); // "NamedFoo"
+NamedFoo.name; // ReferenceError: NamedFoo is not defined
+Foo.name; // "NamedFoo"
+```
+
 
 ## Constructors
 The constructor method is a special method for creating and initializing an object created with a class.
