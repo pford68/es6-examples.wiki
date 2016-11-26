@@ -19,11 +19,13 @@ See [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
    * Returns the number of elements in the Set.
 * ``add()``
 * ``delete()``
-* ``has()``
+* ``has(value)``
+   * Returns true/false for whether an element is present with the given value in the Set object or not.
 * ``clear()``
 * ``forEach()``
 * ``entries()``
 * ``values()``
+    * Returns a new Iterator object that contains the values for each element in the Set object in insertion order.
 * ``keys()``
     * Yes, Set has a ``keys()`` method, but it returns the same thing as ``values()``.
 
