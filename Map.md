@@ -5,8 +5,13 @@ Objects are similar to Maps in that both let you set keys to values, retrieve th
 ```javascript
 new Map([iterable])
 ```
-* The Map constructor takes an iterable object[1](#iterable-def) as input.
+* The Map constructor takes an optional iterable object[1](#iterable-def) as input.
 * The constructor **can** have zero parameters.
+* The kind of array that will work as input is a two-dimensional array of key-value pairs, where each element is an array with a key and value for the two elements:
+   ```javascript
+   var array = [['key1', 'value1'], ['key2', 100]];
+   var map = new Map(array);
+   ```
 
 ## Differences between Maps and Objects
 * An Object has a prototype, so there are default keys in the map. This could be bypassed by using map = Object.create(null) since ES5, but was seldom done.
