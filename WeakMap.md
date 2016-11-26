@@ -12,6 +12,15 @@ new WeakMap([iterable])
 * The constructor takes an iterable object as input.
 * The constructor **can** have zero parameters.
 
+## Differences from Map
+* WeakMap only accepts objects as keys. 
+   * This means that {}, function(){} (remember that functions inherit from Object), and instances of your own classes are allowed, 
+   * But 'key', 10, and other primitive data types are not.
+* WeakMap objects don’t prevent garbage collection if there aren’t any other references to an object which is acting as a key (the reference is weak). 
+   * Due to this difference, there is no method to retrieve keys (for example the Map.prototype.keys() method for Map) or more than one element at once (like Map.prototype.values() and Map.prototype.entries()).  See [Why WeakMap](#why-weakmap) for more information.
+
+It’s also worth noting that Chrome 37 and Opera 24 (the latest stables at the time of writing) support WeakMap and its methods without a flag, while the same isn’t true for Map.
+
 ## Why WeakMap?
 The same API could be implemented in JavaScript with two arrays (one for keys, one for values) shared by the four API methods. Such an implementation would have two main inconveniences. The first one is an O(n) search (n being the number of keys in the map). The second one is a memory leak issue. With manually written maps, the array of keys would keep references to key objects, preventing them from being garbage collected. 
 
