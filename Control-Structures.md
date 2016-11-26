@@ -107,7 +107,7 @@ for (var value of iterable) {
 // 2
 ```
 
-### Difference between for...of and for...in
+### Difference between ``for...of`` and ``for...in``
 In short, ``for...of`` is only for collections, not objects, unless the latter has a Symbol.iterator.
 * The ``for...in`` loop will iterate over all enumerable properties of an **object**.
 * The ``for...of`` syntax is specific to **collections**, rather than all objects. It will iterate in this manner over the elements of any collection that has a [Symbol.iterator] property.
