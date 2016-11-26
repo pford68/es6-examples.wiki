@@ -49,3 +49,8 @@ for (let item of mySet) console.log(item);
 
 ## References
 * [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+
+## Related
+* [WeakSet](weakset)
+* [Map](map)
+* [WeakMap](weakmap)
