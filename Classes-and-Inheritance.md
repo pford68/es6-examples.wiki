@@ -33,6 +33,17 @@ class SkinnedMesh extends THREE.Mesh {
 }
 ```
 
+### Hoisting
+An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError:
+
+```javascript
+var p = new Polygon(); // ReferenceError
+
+class Polygon {}
+```
+
+In other words, you must declare a class before you can access it.
+
 ## Constructors
 The constructor method is a special method for creating and initializing an object created with a class.
 * Constructors **cannot be overloaded**.
