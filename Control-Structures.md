@@ -9,6 +9,14 @@ for (variable of iterable) {
 ```
 
 ### Examples
+* [Arrays](#iterating-over-an-array)
+* [Strings](#iterating-over-a-string)
+* [Maps](#iterating-over-a-map)
+* [Sets](#iterating-over-a-set)
+* [DOM Collection](#iterating-over-a-dom-collection)
+* [Iterable Objects](#iterating-over-an-iterable-object)
+
+
 #### Iterating over An Array
 ```javascript
 let iterable = [10, 20, 30];
