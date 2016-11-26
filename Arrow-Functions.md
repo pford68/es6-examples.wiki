@@ -145,7 +145,7 @@ var func = () => {  foo: 1  };               // Calling func() returns undefined
 var func = () => {  foo: function() {}  };   // SyntaxError: function statement requires a name
 ```
 
-This is because the code inside braces ({}) is parsed as a sequence of statements (i.e. foo is treated like a label, not a key in an object literal).
+This is because the code inside braces is parsed as a sequence of statements (i.e. foo is treated like a label, not a key in an object literal).
 
 Instead, wrap the object literal in parentheses:
 
