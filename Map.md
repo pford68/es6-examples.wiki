@@ -92,5 +92,7 @@ myMap.forEach(function(value, key) {
    >Iterable is an Array or other iterable object whose elements are key-value pairs (2-element Arrays).
 
 ## Related
-* [Weak Map](weakmap)
+* [WeakMap](weakmap)
+* [Set](set)
+* [WeakSet](weakset)
 
