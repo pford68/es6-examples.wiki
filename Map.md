@@ -32,8 +32,8 @@ See [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
 * ``size``
    * instance property
    * holds the number of elements in the Map
-* ``get()``
-* ``set()``
+* ``get(key)``
+* ``set(key, value)``
 * ``delete()``
 * ``has(key)``
   * Returns true/false for whether an element with the given key exists or not. 
@@ -45,7 +45,9 @@ See [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
       * map: the Map object being processed
 * ``entries()``
 * ``keys()``
+   * Returns a new Iterator object that contains the values for each element in the Map object in insertion order.
 * ``values()``
+   * Returns a new Iterator object that contains the keys for each element in the Map object in insertion order.
 
 ## Examples
 ```javascript
