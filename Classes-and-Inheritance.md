@@ -174,6 +174,25 @@ StaticMethodCall.anotherStaticMethod();
 // 'Static method has been called from another static method'
 ```
 
+#### From class constructor and other methods
+Static methods are not directly accessible using the this keyword from non-static methods. You need to call them using the class name: CLASSNAME.STATIC_METHOD_NAME() or by calling the method as a property of the constructor: this.constructor.STATIC_METHOD_NAME().
+
+```javascript
+class StaticMethodCall {
+  constructor() {
+    console.log(StaticMethodCall.staticMethod()); 
+    // 'static method has been called.' 
+
+    console.log(this.constructor.staticMethod()); 
+    // 'static method has been called.' 
+  }
+
+  static staticMethod() {
+    return 'static method has been called.';
+  }
+}
+```
+
 ## Subclasses
 ### The ``extends`` keyword
 ```javascript
