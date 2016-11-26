@@ -66,4 +66,10 @@ myMap.forEach(function(value, key) {
 ```
 
 ## References
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+* [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+
+## Notes
+1. <a name="iterable-def"></a> Iterable
+
+   >Iterable is an Array or other iterable object whose elements are key-value pairs (2-element Arrays).
+
