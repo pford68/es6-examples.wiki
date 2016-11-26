@@ -1,4 +1,3 @@
-## WeakMap
 The WeakMap object is a collection of key/value pairs in which the keys are weakly referenced.  
 * The keys must be objects and the values can be arbitrary values.
 * Keys cannot be primitive values or Symbols.
