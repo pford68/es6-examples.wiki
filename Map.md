@@ -29,6 +29,19 @@ Those all are signs that you want a Map for a collection. If in contrast you hav
 ## Methods and Properties
 See [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map).
 
+* ``size``
+   * instance property
+   * holds the number of elements in the Map
+* ``get()``
+* ``set()``
+* ``delete()``
+* ``has()``
+* ``clear()``
+* ``forEach()``
+* ``entries()``
+* ``keys()``
+* ``values()``
+
 ## Examples
 ```javascript
 var myMap = new Map();
