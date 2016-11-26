@@ -1,5 +1,8 @@
 ## Contents
 * [Classes](#classes)
+  * [Class Declarations](#class-declarations)
+    * [Hoisting](#hoisting)
+  * [Class Expressions](#class-expressions)
 * [Constructors](#constructors)
 * [Static Methods/Properties](#static-members)
 * [Subclasses](#subclasses)
@@ -32,9 +35,24 @@ class SkinnedMesh extends THREE.Mesh {
   }
 }
 ```
+### Class Declarations
+The class declaration creates a new class with a given name using prototype-based inheritance.
 
-### Hoisting
-An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError:
+Syntax:
+```javascript
+class name [extends] {
+  // class body
+}
+```
+* The class body of a class declaration is executed in strict mode. The constructor property is optional. 
+* A default constructor is created if you do not provide one.
+* Class declarations are not hoisted (unlike function declarations).
+* You cannot re-declare an existing class.  
+   * Attempting it will throw a TypeError.
+   * This restriction applies only to class declarations, not to class expressions.
+
+#### Hoisting
+An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError[1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes):
 
 ```javascript
 var p = new Polygon(); // ReferenceError
@@ -44,10 +62,44 @@ class Polygon {}
 
 In other words, you must declare a class before you can access it.
 
+### Class Expressions
+Similar to function expressions, class expressions **can be named or unnamed**. If named, the name of the class is local to the class body only. Again, JavaScript classes are using prototype-based inheritance.[3](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class)
+
+Syntax:
+```javascript
+var MyClass = class [className] [extends] {
+  // class body
+};
+```
+
+* With class expressions, you are able to omit the class name ("binding identifier"), which you can't with class statements. 
+* Class expressions allow you to redefine/re-declare classes and don't throw any type errors like class declaration. 
+* The constructor property is optional. 
+* And, typeof the classes generated using this keyword will always be "functions".
+* As with class statements, the class body of class expressions is executed in strict mode.
+
+This is just a simple anonymous class expression which you can refer to using the variable "Foo".
+
+```javascript
+var Foo = class {
+  constructor() {}
+  bar() {
+    return "Hello World!";
+  }
+};
+
+var instance = new Foo();
+instance.bar(); // "Hello World!"
+Foo.name; // "Foo"
+```
+
+
 ## Constructors
 The constructor method is a special method for creating and initializing an object created with a class.
 * Constructors **cannot be overloaded**.
 * A constructor can use the ``super`` keyword to call the constructor of a parent class.
+   * ``super`` can be used only in constructors.
+   * If ``super`` is used, it must be called before ``this`` is used.[2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class)
 * If you don't specify a constructor method, a default constructor is used.
 
 
@@ -130,3 +182,5 @@ class myDate extends Date {
 ## References
 * https://github.com/lukehoban/es6features#classes
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class
