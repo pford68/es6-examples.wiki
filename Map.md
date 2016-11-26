@@ -35,9 +35,14 @@ See [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
 * ``get()``
 * ``set()``
 * ``delete()``
-* ``has()``
+* ``has(key)``
+  * Returns true/false for whether an element with the given key exists or not. 
 * ``clear()``
-* ``forEach()``
+* ``forEach(callback[, thisArg])``
+   * Callback params
+      * value: the value of the element processed
+      * key: the key of the element processed
+      * map: the Map object being processed
 * ``entries()``
 * ``keys()``
 * ``values()``
