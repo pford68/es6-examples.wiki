@@ -6,6 +6,8 @@ The WeakMap object is a collection of key/value pairs in which the keys are weak
   * If you want to have a list of keys, you should use a Map.
 * **In a weak map you can store the data based on a key and when the key gets garbage collected so do the values.**[1](#more-why-weakmap)
 
+In short, a WeakMap is a more memory-safe Map, because values are garbage-collected when their keys are deleted (unless there are other references to those values outside the Map).
+
 ## Syntax
 ```javascript
 new WeakMap([iterable])
