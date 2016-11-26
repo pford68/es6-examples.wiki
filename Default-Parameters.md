@@ -32,7 +32,16 @@ function [name]([param1[ = defaultValue1 ][, ..., paramN[ = defaultValueN ]]]) {
     append(2); //[2], not [1, 2]
     ```
 * In function declarations, you **can** have parameters without defaults **after** parameters with defaults in the parameter list.  (This used to throw an error.)
+* Default parameter values can use default values from earlier parameters in the parameter list.
+* You can use default value assignment with the destructuring assignment notation:
 
+   ```javascript
+   function f([x, y] = [1, 2], {z: z} = {z: 3}) { 
+     return x + y + z; 
+   }
+
+   f(); // 6
+   ```
 
 ## References
 * [Default Parameters on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters)
