@@ -9,3 +9,8 @@ WeakSet is the weak counterpart to the Set data type.
 
 ## References
 * https://www.sitepoint.com/preparing-ecmascript-6-set-weakset/
+
+## Related
+* [Map](map)
+* [WeakMap](weakmap)
+* [Set](set)
