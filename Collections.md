@@ -6,7 +6,7 @@ Objects are similar to Maps in that both let you set keys to values, retrieve th
 ```javascript
 new Map([iterable])
 ```
-* The Map constructor takes an iterable object as input.
+* The Map constructor takes an iterable object[1](#iterable-def) as input.
 
 ### Differences between Maps and Objects
 * An Object has a prototype, so there are default keys in the map. This could be bypassed by using map = Object.create(null) since ES5, but was seldom done.
@@ -73,3 +73,8 @@ myMap.forEach(function(value, key) {
 
 ## References
 * [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
+
+## Notes
+1. <a name="iterable-def"></a> Iterable
+
+   >Iterable is an Array or other iterable object whose elements are key-value pairs (2-element Arrays).
