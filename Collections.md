@@ -66,6 +66,18 @@ myMap.forEach(function(value, key) {
 ```
 
 ## Set
+The Set is a collection of unique values.  
+* They can be of any type, whether primitive values or object references.
+* You can iterate through the elements of a set in insertion order. 
+* A value in the Set may only occur once; it is unique in the Set's collection.
+
+### Set Syntax
+```javascript
+new Set([iterable]);
+```
+* The Set constructor takes an Iterable object as input.
+* If an iterable object is passed, all of its elements will be added to the new Set. null is treated as undefined.
+
 
 ## WeakMap
 
