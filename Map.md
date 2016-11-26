@@ -66,7 +66,7 @@ myMap.forEach(function(value, key) {
 ```
 
 ## References
-* [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+* [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
 
 ## Notes
 1. <a name="iterable-def"></a> Iterable
