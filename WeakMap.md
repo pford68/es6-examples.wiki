@@ -4,7 +4,7 @@ The WeakMap object is a collection of key/value pairs in which the keys are weak
 * Because of references being weak, **WeakMap keys are not enumerable** (i.e. there is no method giving you a list of the keys). 
   * If they were, the list would depend on the state of garbage collection, introducing non-determinism. 
   * If you want to have a list of keys, you should use a Map.
-* In a weak map you can store the data based on a key and when the key gets garbage collected so do the values.
+* In a weak map you can store the data based on a key and when the key gets garbage collected so do the values.[1](#more-why-weakmap)
 
 ## Syntax
 ```javascript
@@ -27,7 +27,7 @@ The same API could be implemented in JavaScript with two arrays (one for keys, o
 
 In native WeakMaps, references to key objects are held "weakly", which means that they do not prevent garbage collection in case there would be no other reference to the object.  
 
-* WeakMaps provide a way to extend objects from the outside without interfering with garbage collection.[2](#more-why-weakmap)
+* WeakMaps provide a way to extend objects from the outside without interfering with garbage collection.[2](#more-why-weakmap2)
   * Whenever you want to extend an object but can't because it is sealed - or from an external source - a WeakMap can be applied.
   * A WeakMap is a map (dictionary) where the keys are weak - that is, if all references to the key are lost and there are no more references to the value - the value can be garbage collected. 
 
@@ -93,3 +93,4 @@ Some use cases that would otherwise cause a memory leak and are enabled by WeakM
 ## Notes
 1. <a name="more-why-weakmap"></a> http://stackoverflow.com/questions/29413222/what-are-the-actual-uses-of-es6-weakmap
 1. <a name="more-why-weakmap2"></a> Ibid
+1. <a name="more-why-weakmap3"></a> Ibid
