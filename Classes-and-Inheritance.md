@@ -38,6 +38,29 @@ class ChildClass extends ParentClass { ... }
 The extends keyword can be used to subclass custom classes as well as built-in objects.
 The .prototype of the extension must be an Object or null.
 
+#### Example
+```javascript
+class Square extends Polygon {
+  constructor(length) {
+    // Here, it calls the parent class' constructor with lengths
+    // provided for the Polygon's width and height
+    super(length, length);
+    // Note: In derived classes, super() must be called before you
+    // can use 'this'. Leaving this out will cause a reference error.
+    this.name = 'Square';
+  }
+
+  get area() {
+    return this.height * this.width;
+  }
+
+  set area(value) {
+    this.height = this.width = Math.sqrt(value);
+    this.area = value;
+  } 
+}
+```
+
 ## References
 * https://github.com/lukehoban/es6features#classes
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends
