@@ -4,6 +4,7 @@
     * [Hoisting](#hoisting)
   * [Class Expressions](#class-expressions)
 * [Constructors](#constructors)
+  * [Default Constructors](#default-constructors)
 * [Static Methods/Properties](#static-members)
 * [Subclasses](#subclasses)
 
