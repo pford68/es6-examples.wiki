@@ -3,7 +3,7 @@ The rest parameter syntax allows us to represent an indefinite number of argumen
 * You don't have to convert rest parameters to an array to use Array methods, as you do with ``arguments``.
 
 ## Syntax
-``javascript
+```javascript
 function(...varargs) {
   // ...
 }
@@ -11,7 +11,7 @@ function(...varargs) {
 function(a, b, ...varargs) {
   // ...
 }
-``
+```
 
 In the second example, "varargs" would collect the third argument of the function (because the first one is mapped to a, and the second to b) **and all the subsequent arguments**.
 
