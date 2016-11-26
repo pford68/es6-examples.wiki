@@ -1,4 +1,3 @@
-## Default Parameters
 In ES6 you can assign a default value to a parameter in the function declaration.
 
 Previously the general strategy for setting defaults was to test parameter values in the body of the function and assign a value if they are undefined.  With default parameters, the check in the function body is no longer necessary. Now, you can simply put 1 as the default value for b in the function head:
@@ -11,7 +10,7 @@ function multiply(a, b = 1) {
 multiply(5); // 5
 ```
 
-### Syntax
+## Syntax
 ```javascript
 function [name]([param1[ = defaultValue1 ][, ..., paramN[ = defaultValueN ]]]) {
    statements
