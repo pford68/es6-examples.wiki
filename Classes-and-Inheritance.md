@@ -48,6 +48,23 @@ There can only be one special method with the name "constructor" in a class. A S
 constructor([arguments]) { ... }
 ```
 
+### Default constructors
+If you don't specify a constructor method, a default constructor is used. 
+
+For base classes, the default constructor is:
+
+```javascript
+constructor() {}
+```
+
+For derived classes, the default constructor is:
+
+```javascript
+constructor(...args) {
+  super(...args);
+}
+````
+
 
 ## Static members
 Declared with the ``static`` keyword.
