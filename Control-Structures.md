@@ -14,7 +14,7 @@ for (variable of iterable) {
 * [Maps](#iterating-over-a-map)
 * [Sets](#iterating-over-a-set)
 * [DOM Collection](#iterating-over-a-dom-collection)
-* [Iterable Objects](#iterating-over-an-iterable-object)
+* [Iterable Objects](#iterating-over-iterable-objects)
 
 
 #### Iterating over An Array
