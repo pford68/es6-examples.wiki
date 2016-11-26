@@ -5,7 +5,7 @@
   * [Class Expressions](#class-expressions)
 * [Constructors](#constructors)
   * [Default Constructors](#default-constructors)
-* [Static Methods/Properties](#static-members)
+* [Static Methods](#static-methods)
 * [Subclasses](#subclasses)
 
 ## Classes
@@ -147,10 +147,32 @@ constructor(...args) {
 ````
 
 
-## Static members
+## Static Methods
 Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.[4](#boxing)
 
+Syntax:
+```javascript
+static methodName() { ... }
+```
 
+#### Calling static methods other static methods
+In order to call a static method within another static method of the same class, **you can use** the ``this`` keyword.[5](#static-this)
+
+```javascript
+class StaticMethodCall {
+  static staticMethod() {
+    return 'Static method has been called';
+  }
+  static anotherStaticMethod() {
+    return this.staticMethod() + ' from another static method';
+  }
+}
+StaticMethodCall.staticMethod(); 
+// 'Static method has been called'
+
+StaticMethodCall.anotherStaticMethod(); 
+// 'Static method has been called from another static method'
+```
 
 ## Subclasses
 ### The ``extends`` keyword
@@ -230,3 +252,4 @@ class myDate extends Date {
    let eat = Animal.eat;
    eat(); // undefined...expected because eat is static, but it would happen here anyway.
    ```
+1. <a name="static-this"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static
