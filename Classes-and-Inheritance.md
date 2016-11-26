@@ -53,7 +53,7 @@ class name [extends] {
    * This restriction applies only to class declarations, not to class expressions.
 
 #### Hoisting
-An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError[1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes):
+An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError[1](#classes-declare-only-once):
 
 ```javascript
 var p = new Polygon(); // ReferenceError
@@ -64,7 +64,7 @@ class Polygon {}
 In other words, you must declare a class before you can access it.
 
 ### Class Expressions
-Similar to function expressions, class expressions **can be named or unnamed**. If named, the name of the class is local to the class body only. Again, JavaScript classes are using prototype-based inheritance.[3](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class)
+Similar to function expressions, class expressions **can be named or unnamed**. If named, the name of the class is local to the class body only. Again, JavaScript classes are using prototype-based inheritance.[3](#classes-prototype-based)
 
 Syntax:
 ```javascript
@@ -117,7 +117,7 @@ The constructor method is a special method for creating and initializing an obje
 * Constructors **cannot be overloaded**.
 * A constructor can use the ``super`` keyword to call the constructor of a parent class.
    * ``super`` can be used only in constructors.
-   * If ``super`` is used, it must be called before ``this`` is used.[2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class)
+   * If ``super`` is used, it must be called before ``this`` is used.[2](#call-super-first)
 * If you don't specify a constructor method, a default constructor is used.
 
 
@@ -148,7 +148,9 @@ constructor(...args) {
 
 
 ## Static members
-Declared with the ``static`` keyword.
+Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.[4](#
+
+
 
 ## Subclasses
 ### The ``extends`` keyword
@@ -202,3 +204,29 @@ class myDate extends Date {
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class
+
+## Notes
+1. <a name="classes-declare-only-once"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+1. <a name="call-super-first"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class
+1. <a name="classes-prototype-based"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class
+1.  Boxing with prototype and static methods
+
+    When a static or prototype method called without an object valued "this" or with "this" as Boolean, string, number, undefined or null, Then the this value would be undefined inside the called function. Autoboxing will not happen here. The behaviour will be same even if we write the code in non strict mode.
+
+   ```javascript
+   class Animal { 
+     speak() {
+       return this;
+     }
+     static eat() {
+       return this;
+     }
+   }
+
+   let obj = new Animal();
+   let speak = obj.speak;
+   speak(); // undefined
+
+   let eat = Animal.eat;
+   eat(); // undefined
+   ```
