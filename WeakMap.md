@@ -34,6 +34,7 @@ Some use cases that would otherwise cause a memory leak and are enabled by WeakM
 
 ## References
 * [WeakMaps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap)
+* http://stackoverflow.com/questions/29413222/what-are-the-actual-uses-of-es6-weakmap
 
 ## Notes
 1. <a name="more-why-weakmap"></a> http://stackoverflow.com/questions/29413222/what-are-the-actual-uses-of-es6-weakmap
