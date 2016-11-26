@@ -12,7 +12,21 @@ new Set([iterable]);
 * If an iterable object is passed, all of its elements will be added to the new Set. null is treated as undefined.
 
 ## Methods/Propertes
-* See [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).
+See [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).
+
+* ``size``
+   * Instance property
+   * Returns the number of elements in the Set.
+* ``add()``
+* ``delete()``
+* ``has()``
+* ``clear()``
+* ``forEach()``
+* ``entries()``
+* ``values()``
+* ``keys()``
+    * Yes, Set has a ``keys()`` method, but it returns the same thing as ``values()``.
+
 
 ## Example
 ```javascript
