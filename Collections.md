@@ -1,6 +1,13 @@
 ## Map
 Objects are similar to Maps in that both let you set keys to values, retrieve those values, delete keys, and detect whether something is stored at a key. Because of this (and because there were no built-in alternatives), Objects have been used as Maps historically; however, there are important differences between Objects and Maps that make using a Map better.
 
+### Map Syntax
+
+```javascript
+new Map([iterable])
+```
+* The Map constructor takes an iterable object as input.
+
 ### Differences between Maps and Objects
 * An Object has a prototype, so there are default keys in the map. This could be bypassed by using map = Object.create(null) since ES5, but was seldom done.
 * The keys of an Object are Strings and Symbols, whereas they can be any value for a Map, including functions, objects, and or any primitive.
