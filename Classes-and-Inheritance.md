@@ -36,7 +36,9 @@ Declared with the ``static`` keyword.
 class ChildClass extends ParentClass { ... }
 ```
 The extends keyword can be used to subclass custom classes as well as built-in objects.
-The .prototype of the extension must be an Object or null.
+The .prototype of the extension must be an Object or null.  
+
+You can also extend ``null``, though I'm not sure why you would want to.
 
 #### Example
 ```javascript
