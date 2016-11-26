@@ -34,6 +34,20 @@ class SkinnedMesh extends THREE.Mesh {
 ```
 
 ## Constructors
+The constructor method is a special method for creating and initializing an object created with a class.
+* Constructors **cannot be overloaded**.
+* A constructor can use the ``super`` keyword to call the constructor of a parent class.
+* If you don't specify a constructor method, a default constructor is used.
+
+
+### No overloading of constructors
+There can only be one special method with the name "constructor" in a class. A SyntaxError will be thrown, if the class contains more than one occurrence of a constructor method.
+
+### Syntax
+```javascript
+constructor([arguments]) { ... }
+```
+
 
 ## Static members
 Declared with the ``static`` keyword.
