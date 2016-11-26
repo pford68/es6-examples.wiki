@@ -21,7 +21,21 @@ There are three main differences between rest parameters and the arguments objec
 
 * Rest parameters are only the ones that haven't been given a separate name, while the arguments object contains all arguments passed to the function;
 * The ``arguments`` object is not a real array, while rest parameters are Array instances, meaning methods like ``sort``, ``map``, ``forEach`` or ``pop`` can be applied on it directly;
-* The ``argumentsaa object has additional functionality specific to itself (like the callee property).
+* The ``argumentsa`` object has additional functionality specific to itself (like the callee property).
+
+## Destructuring rest parameters
+
+Rest parameters can be destructured, that means that their data can be extracted into distinct variables.
+
+```javascript
+function f(...[a, b, c]) {
+  return a + b + c;
+}
+
+f(1)          // NaN (b and c are undefined)
+f(1, 2, 3)    // 6
+f(1, 2, 3, 4) // 6 (the fourth parameter is not destructured)
+```
 
 ## References
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters
