@@ -89,7 +89,7 @@ for (let paragraph of articleParagraphs) {
 }
 ```
 
-#### Iterating over other iterable objects
+#### Iterating over iterable objects
 You can also iterate over an object that explicitly implements iterable protocol:
 
 ```javascript
