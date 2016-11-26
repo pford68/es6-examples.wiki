@@ -48,4 +48,4 @@ for (let item of mySet) console.log(item);
 
 
 ## References
-* [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Seet)
+* [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
