@@ -4,7 +4,7 @@ The WeakMap object is a collection of key/value pairs in which the keys are weak
 * Because of references being weak, **WeakMap keys are not enumerable** (i.e. there is no method giving you a list of the keys). 
   * If they were, the list would depend on the state of garbage collection, introducing non-determinism. 
   * If you want to have a list of keys, you should use a Map.
-* In a weak map you can store the data based on a key and when the key gets garbage collected so do the values.[1](#more-why-weakmap)
+* **In a weak map you can store the data based on a key and when the key gets garbage collected so do the values.**[1](#more-why-weakmap)
 
 ## Syntax
 ```javascript
