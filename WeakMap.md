@@ -100,3 +100,8 @@ Some use cases that would otherwise cause a memory leak and are enabled by WeakM
 
     > @ltamajs4 sure, in the useObj example using a Map and not a WeakMap we use the passed in object as a map key. The object is never removed from the map (since we wouldn't know when to do that) so there is always a reference to it and it can never be garbage collected. In the WeakMap example as soon as all other references to the object are gone - the object can be cleared from the WeakMap. If you're still not sure what I mean please let me know – Benjamin Gruenbaum Oct 28 at 13:56
     * I'm not sure that latter point, not knowing when to remove "obj," is correct.  It seems like we could remove it before we re-set.
+
+## Related
+* [Map](map)
+* [Set](set)
+* [WeakSet](weakset)
