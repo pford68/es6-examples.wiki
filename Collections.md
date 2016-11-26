@@ -148,7 +148,7 @@ In native WeakMaps, references to key objects are held "weakly", which means tha
 
 ### Use cases
 Some use cases that would otherwise cause a memory leak and are enabled by WeakMaps include:[3](more-why-weakmap2)
-* Keeping private data about a specific object and only giving access to it to people with a reference to the Map. * A more ad-hoc approach is coming with the private-symbols proposal but that's a long time from now.
+* Keeping private data about a specific object and only giving access to it to people with a reference to the Map. 
 * Keeping data about library objects without changing them or incurring overhead.
 * Keeping data about a small set of objects where many objects of the type exists to not incur problems with hidden classes JS engines use for objects of the same type.
 * Keeping data about host objects like DOM nodes in the browser.
