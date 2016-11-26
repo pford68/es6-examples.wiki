@@ -7,6 +7,7 @@ Objects are similar to Maps in that both let you set keys to values, retrieve th
 new Map([iterable])
 ```
 * The Map constructor takes an iterable object[1](#iterable-def) as input.
+* The constructor **can** have zero parameters.
 
 ### Differences between Maps and Objects
 * An Object has a prototype, so there are default keys in the map. This could be bypassed by using map = Object.create(null) since ES5, but was seldom done.
@@ -76,10 +77,32 @@ The Set is a collection of unique values.
 new Set([iterable]);
 ```
 * The Set constructor takes an Iterable object as input.
+* The constructor **can** have zero parameters.
 * If an iterable object is passed, all of its elements will be added to the new Set. null is treated as undefined.
 
+### Set Methods/Propertes
+* See [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).
 
 ## WeakMap
+The WeakMap object is a collection of key/value pairs in which the keys are weakly referenced.  
+* The keys must be objects and the values can be arbitrary values.
+* Keys cannot be primitive values or Symbols.
+* Because of references being weak, **WeakMap keys are not enumerable** (i.e. there is no method giving you a list of the keys). 
+  * If they were, the list would depend on the state of garbage collection, introducing non-determinism. 
+  * If you want to have a list of keys, you should use a Map.
+
+### WeakMap Syntax
+```javascript
+new WeakMap([iterable])
+```
+* The constructor takes an iterable object as input.
+* The constructor **can** have zero parameters.
+
+### Why WeakMap?
+The experienced JavaScript programmer will notice that this API could be implemented in JavaScript with two arrays (one for keys, one for values) shared by the four API methods. Such an implementation would have two main inconveniences. The first one is an O(n) search (n being the number of keys in the map). The second one is a memory leak issue. With manually written maps, the array of keys would keep references to key objects, preventing them from being garbage collected. In native WeakMaps, references to key objects are held "weakly", which means that they do not prevent garbage collection in case there would be no other reference to the object.
+
+### WeakMap Methods/Properties
+* See [WeakMaps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap).
 
 ## WeakSet
 
