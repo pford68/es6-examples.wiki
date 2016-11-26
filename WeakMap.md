@@ -29,7 +29,7 @@ In native WeakMaps, references to key objects are held "weakly", which means tha
 
 * WeakMaps provide a way to extend objects from the outside without interfering with garbage collection.[2](#more-why-weakmap2)
   * Whenever you want to extend an object but can't because it is sealed - or from an external source - a WeakMap can be applied.
-  * A WeakMap is a map (dictionary) where the keys are weak - that is, if all references to the key are lost and there are no more references to the value - the value can be garbage collected. 
+* A WeakMap is a map (dictionary) where the keys are weak - that is, if all references to the key are lost and there are no more references to the value - the value can be garbage collected. 
 
 ### Example
 Let's say I'm using an API that gives me a certain object:
