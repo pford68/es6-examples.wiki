@@ -46,6 +46,16 @@ myMap.get({});           // undefined, because keyObj !== {}
 myMap.get(function() {}) // undefined, because keyFunc !== function () {}
 ```
 
+### Iterating Maps
+Maps can be iterated using the ``forEach()`` method:
+
+```javascript
+myMap.forEach(function(value, key) {
+  console.log(key + " = " + value);
+});
+// Will show 2 logs; first with "0 = zero" and second with "1 = one"
+```
+
 ## Set
 
 ## WeakMap
