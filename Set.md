@@ -17,12 +17,16 @@ See [Sets on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
 * ``size``
    * Instance property
    * Returns the number of elements in the Set.
-* ``add()``
-* ``delete()``
+* ``add(value)``
+* ``delete(value)``
 * ``has(value)``
    * Returns true/false for whether an element is present with the given value in the Set object or not.
 * ``clear()``
-* ``forEach()``
+* ``forEach(callback[, thisArg])``
+    * The callback function receives three parameters:
+       * value: the value of the element processed
+       * key: same as the value parameter
+       * set: the Set object processed
 * ``entries()``
 * ``values()``
     * Returns a new Iterator object that contains the values for each element in the Set object in insertion order.
