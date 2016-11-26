@@ -34,7 +34,7 @@ See [Maps on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
    * holds the number of elements in the Map
 * ``get(key)``
 * ``set(key, value)``
-* ``delete()``
+* ``delete(key)``
 * ``has(key)``
   * Returns true/false for whether an element with the given key exists or not. 
 * ``clear()``
