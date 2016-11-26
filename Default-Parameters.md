@@ -19,17 +19,18 @@ function [name]([param1[ = defaultValue1 ][, ..., paramN[ = defaultValueN ]]]) {
 
 ## Notes
 * Even if you pass explicitly pass ``undefined`` to a parameter with a default value, the default parameter will be used.
-* Default parameters are evaluated at call time, so unlike e.g. in Python, **a new object is created each time the function is called**.  In the following example, a new array is created and assigned to the second parameter each time ``append()`` is called without an actual second parameter.
+* Default parameters are evaluated at call time, so unlike e.g. in Python, **a new object is created each time the function is called**.  
+  * In the following example, a new array is created and assigned to the second parameter each time ``append()`` is called without an actual second parameter.
 
-```javascript
-function append(value, array = []) {
-  array.push(value);
-  return array;
-}
+    ```javascript
+    function append(value, array = []) {
+      array.push(value);
+      return array;
+    }
 
-append(1); //[1]
-append(2); //[2], not [1, 2]
-```
+    append(1); //[1]
+    append(2); //[2], not [1, 2]
+    ```
 
 
 ## References
