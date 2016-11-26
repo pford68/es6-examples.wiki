@@ -30,6 +30,49 @@ In native WeakMaps, references to key objects are held "weakly", which means tha
   * Whenever you want to extend an object but can't because it is sealed - or from an external source - a WeakMap can be applied.
   * A WeakMap is a map (dictionary) where the keys are weak - that is, if all references to the key are lost and there are no more references to the value - the value can be garbage collected. 
 
+### Example
+Let's say I'm using an API that gives me a certain object:
+
+```javascript
+var obj = getObjectFromLibrary();
+```
+
+Now, I have a method that uses the object:
+
+```javascript
+function useObj(obj){
+   doSomethingWith(obj);
+}
+```
+
+I want to keep track of how many times the method was called with a certain object and report if it happens more than N times. Naively one would think to use a Map:
+
+```javascript
+var map = new Map(); // maps can have object keys
+function useObj(obj){
+    doSomethingWith(obj);
+    var called = map.get(obj) || 0;
+    called++; // called one more time
+    if(called > 10) report(); // Report called more than 10 times
+    map.set(obj, called);
+}
+```
+
+This works, but it has a memory leak - we now keep track of every single library object passed to the function which keeps the library objects from ever being garbage collected. Instead - we can use a WeakMap:
+
+```javascript
+var map = new WeakMap(); // create a weak map
+function useObj(obj){
+    doSomethingWith(obj);
+    var called = map.get(obj) || 0;
+    called++; // called one more time
+    if(called > 10) report(); // Report called more than 10 times
+    map.set(obj, called);
+}
+```
+
+And the memory leak is gone.
+
 ## Use cases
 Some use cases that would otherwise cause a memory leak and are enabled by WeakMaps include:[3](more-why-weakmap2)
 * Keeping private data about a specific object and only giving access to it to people with a reference to the Map. 
