@@ -35,6 +35,9 @@ Declared with the ``static`` keyword.
 ```javascript
 class ChildClass extends ParentClass { ... }
 ```
+The extends keyword can be used to subclass custom classes as well as built-in objects.
+The .prototype of the extension must be an Object or null.
 
 ## References
 * https://github.com/lukehoban/es6features#classes
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends
