@@ -95,5 +95,6 @@ Some use cases that would otherwise cause a memory leak and are enabled by WeakM
 1. <a name="more-why-weakmap2"></a> Ibid
 1. <a name="more-why-weakmap3"></a> Ibid
 1. <a name="memory-leak-explanation"></a>In this example, the memory leak stems from the fact that "obj" is never removed from the Map.  According to the author of the [example](http://stackoverflow.com/questions/29413222/what-are-the-actual-uses-of-es6-weakmap), this is because we would not know when to remove it, in this scenario.
+
     > @ltamajs4 sure, in the useObj example using a Map and not a WeakMap we use the passed in object as a map key. The object is never removed from the map (since we wouldn't know when to do that) so there is always a reference to it and it can never be garbage collected. In the WeakMap example as soon as all other references to the object are gone - the object can be cleared from the WeakMap. If you're still not sure what I mean please let me know – Benjamin Gruenbaum Oct 28 at 13:56
     * I'm not sure that latter point, not knowing when to remove "obj," is correct.  It seems like we could remove it before we re-set.
