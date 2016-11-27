@@ -53,7 +53,7 @@ promise.then(function(result) {
 
 Similarly, ``Promise.reject()`` creates a Promise object which always rejects. 
 
-```javscript
+```javascript
 Promise.resolve('this always resolves').then(function(data) {
   alert(data); //this is called
 });
@@ -64,6 +64,14 @@ Promise.reject('this always rejects').then(function(data) {
   alert(err); //this is called
 });
 ```
+
+## Controlling Execution Order
+The order in which Promises are fulfilled is indeterminate[1](#indeterminate) which means that a seriea of Promises will execute in a different order each time, which isn't always what you want. 
+
+We can enforce ordering in two ways:
+
+1. We can create a Promise only when the previous Promise has been fulfilled. 
+1. We can use ``Promises.all()`` to create one single Promise that resolves only when each Promise in the series has been fulfilled and passes the fulfillment values in order.
 
 ## Static Methods
 * ``all(iterable)``
@@ -153,3 +161,6 @@ function fetchMovies() {
 ## References
 * [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 * https://www.sitepoint.com/overview-javascript-promises/
+
+## Notes
+1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
