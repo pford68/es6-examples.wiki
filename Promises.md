@@ -15,7 +15,7 @@
 * [Examples](#examples)
    * [Ajax](#ajax)
    * [``Promise.all()``](#promiseall)
-   * [``setTimeout()``](#setTimeout)
+   * [``setTimeout()``](#settimeout)
 * [Unit Testing](#unit-testing)
 
 ## Description
