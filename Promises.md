@@ -48,6 +48,23 @@ promise.then(function(result) {
 });
 ```
 
+## Controlling Task Execution
+``Promise.resolve()`` creates a new Promise object that always resolves. This means if you create a Promise with this technique and attach a then() to it, the success callback will always be called. You can also pass an argument to resolve() which becomes the fulfillment value of the Promise. If nothing is passed, the fulfillment value is undefined. 
+
+Similarly, ``Promise.reject()`` creates a Promise object which always rejects. 
+
+```javscript
+Promise.resolve('this always resolves').then(function(data) {
+  alert(data); //this is called
+});
+
+Promise.reject('this always rejects').then(function(data) {
+  alert(data); // this is never called
+}).catch(function(err) {
+  alert(err); //this is called
+});
+```
+
 ## Static Methods
 * ``all(iterable)``
   * Returns a promise that either fulfills when all of the promises in the iterable argument have fulfilled or rejects as soon as one of the promises in the iterable argument rejects. 
