@@ -8,6 +8,7 @@
   * [Pausing The Chain](#pausing-the-chain)
 * [Handling Errors](#handling-errors)
 * [Controlling Task Execution](#controlling-task-execution)
+  * [Resolved Promises Do Not Execute Immediately](#resolved-promises-do-not-execute-immediately)
 * [Controlling Execution Order](#controlling-execution-order)
 * [Static Methods](#static-methods)
 * [Instance Properties](#instance-properties)
