@@ -40,6 +40,7 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 
 ### Callbacks
 * Callbacks should return results.[1](#callback-results)
+
   What gets alerted when you run the following code?
    
   ```javascript
