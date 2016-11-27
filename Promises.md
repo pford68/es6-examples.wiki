@@ -54,6 +54,25 @@ promise.then(function(result) {
 });
 ```
 
+However, note that each ``then()`` call returns a forked Promise.  That not only allows ``then()`` calls to be chained, but forms a Chain of Responsibility that is terminated when any ``then()`` in the chain fails. 
+
+Thus, the following are **not** equivalent:
+
+```javascript
+// Exhibit A
+var p = new Promise(/*...*/);
+p.then(func1);
+p.then(func2);
+
+// Exhibit B
+var p = new Promise(/*...*/);
+p.then(func1)
+.then(func2);
+```
+
+* In the first case, func2 will still be called if func1 throws an exception.
+* In the second case, if func1 throws an exception, func2 will not be called.
+
 ## Handling Errors
 The ``then()`` function takes two callbacks as arguments. The second one will be called if the promise was rejected. But, we also have a ``catch()`` function which can be used to handle promise rejection, as shown below. 
 
