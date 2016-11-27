@@ -31,6 +31,17 @@ promise.then(function(result) {
 });
 ```
 
+## Handling Errors
+The ``then()`` function takes two callbacks as arguments. The second one will be called if the promise was rejected. But, we also have a ``catch()`` function which can be used to handle promise rejection, as shown below. 
+
+```javascript
+promise.then(function(result) {
+  console.log('Got data!', result);
+}).catch(function(error) {
+  console.log('Error occurred!', error);
+});
+```
+
 ## Instance Properties/Methods
 ### Properties
 #### Promise.prototype.constructor
