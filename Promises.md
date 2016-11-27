@@ -163,6 +163,7 @@ function fetchMovies() {
 ## References
 * [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 * https://www.sitepoint.com/overview-javascript-promises/
+* https://www.sitepoint.com/deeper-dive-javascript-promises/
 
 ## Notes
 1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
