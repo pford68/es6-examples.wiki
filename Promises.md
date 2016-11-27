@@ -48,6 +48,22 @@ promise.then(function(result) {
 });
 ```
 
+## Static Methods
+* ``all(iterable)``
+  * Returns a promise that either fulfills when all of the promises in the iterable argument have fulfilled or rejects as soon as one of the promises in the iterable argument rejects. 
+  * If the returned promise fulfills, it is fulfilled with an array of the values from the fulfilled promises in same order as defined in the iterable. 
+  * If the returned promise rejects, it is rejected with the reason from the first promise in the iterable that rejected. 
+  * This method can be useful for aggregating results of multiple promises.
+* ``race(iterable)``
+  * Returns a promise that fulfills or rejects as soon as one of the promises in the iterable fulfills or rejects, with the value or reason from that promise.
+* ``reject(reason)``
+  * Returns a Promise object that is rejected with the given reason.
+* ``resolve(value)``
+  * Returns a Promise object that is resolved with the given value. 
+  * If the value is a thenable (i.e. has a then method), the returned promise will "follow" that thenable, adopting its eventual state; otherwise the returned promise will be fulfilled with the value. 
+  * Generally, if you don't know if a value is a promise or not, Promise.resolve(value) it instead and work with the return value as a promise.
+
+
 ## Instance Properties
 * ``constructor``
   * The function that created an instance's prototype. This is the Promise function by default.
