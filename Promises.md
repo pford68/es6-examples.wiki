@@ -23,6 +23,10 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 * The executor normally initiates some asynchronous work and then, once that completes, calls either the resolve or reject function to resolve the promise or else reject it if an error occurred.
 * If an error is thrown in the executor function, the promise is rejected. The return value of the executor is ignored.
 
+## Use Cases
+* Ajax
+* Preloading images in parallel
+
 ## Promise Chaining
 Promises can be chained.
 
@@ -159,11 +163,16 @@ function fetchMovies() {
 }
 ```
 
+## Unit Testing
+TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/
+
 
 ## References
 * [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 * https://www.sitepoint.com/overview-javascript-promises/
 * https://www.sitepoint.com/deeper-dive-javascript-promises/
+* https://www.sitepoint.com/preloading-images-in-parallel-with-promises/
+* https://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/
 
 ## Notes
 1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
