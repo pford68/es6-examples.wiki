@@ -48,17 +48,15 @@ promise.then(function(result) {
 });
 ```
 
-## Instance Properties/Methods
-### Properties
-#### Promise.prototype.constructor
-The function that created an instance's prototype. This is the Promise function by default.
+## Instance Properties
+* ``constructor``
+  * The function that created an instance's prototype. This is the Promise function by default.
 
-### Methods
-#### Promise.prototype.catch(onRejected)
-Appends a rejection handler callback to the promise, and returns a new promise resolving to the return value of the callback if it is called, or to its original fulfillment value if the promise is instead fulfilled.
-
-#### Promise.prototype.then(onFulfilled, onRejected)
-Appends fulfillment and rejection handlers to the promise, and returns a new promise resolving to the return value of the called handler, or to its original settled value if the promise was not handled (i.e. if the relevant handler onFulfilled or onRejected is not a function).
+### Instance Methods
+* ``catch(onRejected)``
+  * Appends a rejection handler callback to the promise, and returns a new promise resolving to the return value of the callback if it is called, or to its original fulfillment value if the promise is instead fulfilled.
+* ``then(onFulfilled [, onRejected])``
+  * Appends fulfillment and rejection handlers to the promise, and returns a new promise resolving to the return value of the called handler, or to its original settled value if the promise was not handled (i.e. if the relevant handler onFulfilled or onRejected is not a function).
 * The second parameter is optional.  You can use ``catch()`` instead.
 
 ## Examples
