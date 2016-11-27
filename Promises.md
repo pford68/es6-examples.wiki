@@ -73,6 +73,8 @@ We can enforce ordering in two ways:
 1. We can create a Promise only when the previous Promise has been fulfilled. 
 1. We can use ``Promises.all()`` to create one single Promise that resolves only when each Promise in the series has been fulfilled and passes the fulfillment values in order.
 
+The fulfillment value of this Promise is the array of fulfillment values of each Promise, **with the order maintained.** So, once the Promise fulfills we can simply iterate over the array of data and extract the data. Also note that **if any Promise in the array is rejected, the returned new Promise is rejected with that rejection value**.
+
 ## Static Methods
 * ``all(iterable)``
   * Returns a promise that either fulfills when all of the promises in the iterable argument have fulfilled or rejects as soon as one of the promises in the iterable argument rejects. 
