@@ -39,7 +39,21 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 * If an error is thrown in the executor function, the promise is rejected. The return value of the executor is ignored.
 
 ### Callbacks
-* Callbacks should return results[1](https://www.sitepoint.com/six-things-might-know-promises/)
+* Callbacks should return results.[1](#callback-results)
+  What gets alerted when you run the following code?
+   
+  ```javascript
+   var p = new Promise(function(resolve, reject) {
+      resolve("hello world");
+   });
+
+   p.then(function(str) {})
+    .then(function(str) {
+      alert(str);
+   });
+   ```
+
+   The alert in the second ``then()`` does not display anything. This is because callbacks, in the context of promises, aren’t so much callbacks as they are transformers of results. **The promise expects your callback to either return the same result or a replacement, which then gets passed on to the next callback.**
 
 ## Use Cases
 * Ajax
