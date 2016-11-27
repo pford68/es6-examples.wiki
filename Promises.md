@@ -13,6 +13,10 @@
 * [Instance Properties](#instance-properties)
 * [Instance Methods](#instance-methods)
 * [Examples](#examples)
+   * [Ajax](#ajax)
+   * [Promise.all()](#promiseall())
+   * [setTimeout()](#setTimeout())
+
 * [Unit Testing](#unit-testing)
 
 ## Description
@@ -256,6 +260,9 @@ function fetchMovies() {
 ```javascript
 var p3 = new Promise((resolve, reject) => {
     setTimeout(resolve, 3000, "three");
+});
+p3.then(function(data){
+    console.log('setTimeout, simple', data)  ;
 });
 ```
 
