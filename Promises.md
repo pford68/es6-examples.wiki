@@ -80,3 +80,5 @@ var promise = new Promise(function(resolve, reject) {
 
 ## References
 * [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+* https://www.sitepoint.com/overview-javascript-promises/
+   * May be a little out of date.
