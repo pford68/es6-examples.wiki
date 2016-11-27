@@ -2,6 +2,8 @@
 * [Description](#description)
 * [Syntax](#syntax)
 * [Use Cases](#use-cases)
+* [Promise Chaining](#promise-chaining)
+* [Handling Errors](#handling-errors)
 * [Controlling Task Execution](#controlling-task-execution)
 * [Controlling Execution Order](#controlling-execution-order)
 * [Static Methods](#static-methods)
