@@ -109,6 +109,29 @@ var promise = new Promise(function(resolve, reject) {
   });
 ```
 
+### ``Promises.all()``
+
+```javascript
+function fetchMovies() {
+  var titles = document.getElementById('titles').value.split(',');
+  var promises = [];
+
+  for (var i in titles) {
+    promises.push(getMovie(titles[i])); // push the Promises to our array
+  }
+
+  Promise.all(promises).then(function(dataArr) {
+    dataArr.forEach(function(data) {
+      var img = JSON.parse(data)[0].poster.imdb;
+
+      document.getElementById('movies').innerHTML = document.getElementById('movies').innerHTML + '<img src="' + img + '"/>';
+    });
+  }).catch(function(err) {
+    console.log(err);
+  });
+}
+```
+
 
 ## References
 * [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
