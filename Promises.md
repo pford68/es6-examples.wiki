@@ -41,6 +41,7 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 ## Use Cases
 * Ajax
 * Preloading images in parallel
+* setTimeouts and other asynchronous operations
 
 ## Promise Chaining
 Promises can be chained.
