@@ -161,6 +161,25 @@ Promise.reject('this always rejects').then(function(data) {
 });
 ```
 
+### Resolved Promises Do Not Execute Immediately
+This is a potential gotcha.  Merely calling ``resolve()`` in a Promise does not cause it to execute immediately.  Thus, the following code will not work as expected[2](#resolve-not-immediate):
+
+```javascript
+function runme() {
+  var i = 0;
+
+  new Promise(function(resolve) {
+    resolve();
+  })
+  .then(function() {
+    i += 2;
+  });
+  alert(i);  //This will not show "2" as you might expect.
+}
+```
+
+You may think it will alert 2, since the promise is resolved immediately and the then() function is executed immediately (synchronously). However, the promise specification requires all calls to be forcefully asynchronous in an effort to be uniform. Therefore, the alert is called before the value of i is modified.
+
 ## Controlling Execution Order
 The order in which Promises are fulfilled is indeterminate[2](#indeterminate) which means that a seriea of Promises will execute in a different order each time, which isn't always what you want. 
 
@@ -279,4 +298,5 @@ TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-defini
 
 ## Notes
 1. <a name="callback-results"></a>https://www.sitepoint.com/six-things-might-know-promises/
+1. <a name="resolve-not-immediate"></a>https://www.sitepoint.com/six-things-might-know-promises/
 1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
