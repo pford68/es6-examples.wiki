@@ -15,3 +15,6 @@ Symbol.iterator function on an object is responsible for returning the list of v
 ## References
 * http://jsrocks.org/2015/09/javascript-iterables-and-iterators/
 * https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
+
+## Related
+* [Iterators](#iterators)
