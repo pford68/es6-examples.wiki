@@ -1,11 +1,13 @@
 ## Contents
 * [Description](#description)
 * [Syntax](#syntax)
+   * [Callbacks](#callbacks)
 * [Use Cases](#use-cases)
 * [Promise Chaining](#promise-chaining)
 * [Handling Errors](#handling-errors)
 * [Controlling Task Execution](#controlling-task-execution)
 * [Controlling Execution Order](#controlling-execution-order)
+* [Transforming Results](#transforming-results)
 * [Static Methods](#static-methods)
 * [Instance Properties](#instance-properties)
 * [Instance Methods](#instance-methods)
@@ -131,6 +133,20 @@ We can enforce ordering in two ways:
 1. We can use ``Promises.all()`` to create one single Promise that resolves only when each Promise in the series has been fulfilled and passes the fulfillment values in order.
 
 The fulfillment value of this Promise is the array of fulfillment values of each Promise, **with the order maintained.** So, once the Promise fulfills we can simply iterate over the array of data and extract the data. Also note that **if any Promise in the array is rejected, the returned new Promise is rejected with that rejection value**.
+
+## Transforming Results
+Note that you can use a series of ``then()`` calls and callbacks to transform results:
+
+```javascript
+var feetToMetres = function(ft) { return ft*12*0.0254 };
+
+var p = new Promise(/*...*/);
+
+p.then(feetToMetres)
+.then(function(metres) {
+  alert(metres);
+});
+```
 
 ## Static Methods
 * ``all(iterable)``
