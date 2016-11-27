@@ -14,8 +14,8 @@
 * [Instance Methods](#instance-methods)
 * [Examples](#examples)
    * [Ajax](#ajax)
-   * [Promise.all()](#promiseall())
-   * [setTimeout()](#setTimeout())
+   * [Promise.all()](#promiseall)
+   * [setTimeout()](#setTimeout)
 
 * [Unit Testing](#unit-testing)
 
