@@ -233,7 +233,7 @@ var promise = new Promise(function(resolve, reject) {
   });
 ```
 
-### ``Promises.all()``
+### ``Promise.all()``
 
 ```javascript
 function fetchMovies() {
