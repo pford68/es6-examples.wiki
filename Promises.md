@@ -6,6 +6,12 @@ A Promise is in one of these states:
 * fulfilled: meaning that the operation completed successfully.
 * rejected: meaning that the operation failed.
 
+### Status
+The ``Promise.status`` property, which is **code-inaccessible and private**, gives information about these states. Once a promise is rejected or fulfilled, this status gets permanently associated with it. 
+* This means a promise can succeed or fail only once. 
+* If the promise has already been fulfilled and later you attach a ``then()`` to it, the success callback will be correctly called. 
+* So, in the world of promises, we are not interested in knowing when the promise is settled. We are only concerned with the final outcome of the promise.
+
 ## Syntax
 
 ```javascript
