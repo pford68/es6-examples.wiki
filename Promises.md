@@ -252,6 +252,13 @@ function fetchMovies() {
 }
 ```
 
+### ``setTimeout()``
+```javascript
+var p3 = new Promise((resolve, reject) => {
+    setTimeout(resolve, 3000, "three");
+});
+```
+
 ## Unit Testing
 TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/
 
