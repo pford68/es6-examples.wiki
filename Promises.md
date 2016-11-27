@@ -17,6 +17,18 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 * The executor normally initiates some asynchronous work and then, once that completes, calls either the resolve or reject function to resolve the promise or else reject it if an error occurred.
 * If an error is thrown in the executor function, the promise is rejected. The return value of the executor is ignored.
 
+## Promise prototype
+### Properties
+#### Promise.prototype.constructor
+The function that created an instance's prototype. This is the Promise function by default.
+
+### Methods
+#### Promise.prototype.catch(onRejected)
+Appends a rejection handler callback to the promise, and returns a new promise resolving to the return value of the callback if it is called, or to its original fulfillment value if the promise is instead fulfilled.
+
+#### Promise.prototype.then(onFulfilled, onRejected)
+Appends fulfillment and rejection handlers to the promise, and returns a new promise resolving to the return value of the called handler, or to its original settled value if the promise was not handled (i.e. if the relevant handler onFulfilled or onRejected is not a function).
+
 
 ## References
 * [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
