@@ -4,10 +4,11 @@
    * [Callbacks](#callbacks)
 * [Use Cases](#use-cases)
 * [Promise Chaining](#promise-chaining)
+  * [Transforming Results](#transforming-results)
+  * [Pausing The Chain](#pausing-the-chain)
 * [Handling Errors](#handling-errors)
 * [Controlling Task Execution](#controlling-task-execution)
 * [Controlling Execution Order](#controlling-execution-order)
-* [Transforming Results](#transforming-results)
 * [Static Methods](#static-methods)
 * [Instance Properties](#instance-properties)
 * [Instance Methods](#instance-methods)
@@ -96,6 +97,39 @@ p.then(func1)
 * In the first case, func2 will still be called if func1 throws an exception.
 * In the second case, if func1 throws an exception, func2 will not be called.
 
+### Transforming Results
+Note that you can use a series of ``then()`` calls and callbacks to transform results:
+
+```javascript
+var feetToMetres = function(ft) { return ft*12*0.0254 };
+
+var p = new Promise(/*...*/);
+
+p.then(feetToMetres)
+.then(function(metres) {
+  alert(metres);
+});
+```
+
+### Pausing The Chain
+Promises can be paused.  Just because you are already executing inside a ``then()`` function, doesn’t mean you can’t pause it to complete something else first. To pause the current promise, or to have it wait for the completion of another promise, simply return another promise from within ``then()``.
+
+```javascript
+var p = new Promise(/*...*/);
+
+p.then(function(str) {
+  if(!loggedIn) {
+    return new Promise(/*...*/);
+  }
+})
+.then(function(str) {
+  alert("Done.");
+})
+```
+In this example, the alert will not be shown until the new promise has been resolved. This is a convenient way to introduce additional dependencies inside an existing asynchronous code path. For example, you may find that the user session has timed out and you may want to initiate a secondary login before continuing on with the previous code path.
+
+
+
 ## Handling Errors
 The ``then()`` function takes two callbacks as arguments. The second one will be called if the promise was rejected. But, we also have a ``catch()`` function which can be used to handle promise rejection, as shown below. 
 
@@ -133,20 +167,6 @@ We can enforce ordering in two ways:
 1. We can use ``Promises.all()`` to create one single Promise that resolves only when each Promise in the series has been fulfilled and passes the fulfillment values in order.
 
 The fulfillment value of this Promise is the array of fulfillment values of each Promise, **with the order maintained.** So, once the Promise fulfills we can simply iterate over the array of data and extract the data. Also note that **if any Promise in the array is rejected, the returned new Promise is rejected with that rejection value**.
-
-## Transforming Results
-Note that you can use a series of ``then()`` calls and callbacks to transform results:
-
-```javascript
-var feetToMetres = function(ft) { return ft*12*0.0254 };
-
-var p = new Promise(/*...*/);
-
-p.then(feetToMetres)
-.then(function(metres) {
-  alert(metres);
-});
-```
 
 ## Static Methods
 * ``all(iterable)``
