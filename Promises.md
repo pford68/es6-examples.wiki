@@ -6,6 +6,8 @@ A Promise is in one of these states:
 * fulfilled: meaning that the operation completed successfully.
 * rejected: meaning that the operation failed.
 
+## Syntax
+
 ```javascript
 new Promise( /* executor */ function(resolve, reject) { ... } );
 ```
