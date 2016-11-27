@@ -17,4 +17,4 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 
 
 ## References
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+* [Promises on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
