@@ -38,6 +38,9 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 * The executor normally initiates some asynchronous work and then, once that completes, calls either the resolve or reject function to resolve the promise or else reject it if an error occurred.
 * If an error is thrown in the executor function, the promise is rejected. The return value of the executor is ignored.
 
+### Callbacks
+* Callbacks should return results[1](https://www.sitepoint.com/six-things-might-know-promises/)
+
 ## Use Cases
 * Ajax
 * Preloading images in parallel
@@ -105,7 +108,7 @@ Promise.reject('this always rejects').then(function(data) {
 ```
 
 ## Controlling Execution Order
-The order in which Promises are fulfilled is indeterminate[1](#indeterminate) which means that a seriea of Promises will execute in a different order each time, which isn't always what you want. 
+The order in which Promises are fulfilled is indeterminate[2](#indeterminate) which means that a seriea of Promises will execute in a different order each time, which isn't always what you want. 
 
 We can enforce ordering in two ways:
 
@@ -208,6 +211,8 @@ TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-defini
 * https://www.sitepoint.com/deeper-dive-javascript-promises/
 * https://www.sitepoint.com/preloading-images-in-parallel-with-promises/
 * https://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/
+* https://www.sitepoint.com/six-things-might-know-promises/
 
 ## Notes
+1. <a name="callback-results"></a>https://www.sitepoint.com/six-things-might-know-promises/
 1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
