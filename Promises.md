@@ -1,6 +1,7 @@
 ## Contents
 * [Description](#description)
 * [Syntax](#syntax)
+* [Use Cases](#use-cases)
 * [Controlling Task Execution](#controlling-task-execution)
 * [Controlling Execution Order](#controlling-execution-order)
 * [Static Methods](#static-methods)
