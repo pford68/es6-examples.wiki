@@ -52,6 +52,19 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 * The executor normally initiates some asynchronous work and then, once that completes, calls either the resolve or reject function to resolve the promise or else reject it if an error occurred.
 * If an error is thrown in the executor function, the promise is rejected. The return value of the executor is ignored.
 
+Example:
+```javascript
+const p = new Promise(
+    function (resolve, reject) { // (A)
+        ···
+        if (···) {
+            resolve(value); // success
+        } else {
+            reject(reason); // failure
+        }
+    });
+```
+
 ### Callbacks
 * Callbacks should return results.[1](#callback-results)
 
@@ -152,7 +165,7 @@ promise.then(function(result) {
 });
 ```
 
-Note that catch() is simply a more convenient (and recommended) alternative to calling then(). That is, the following two invocations are equivalent:
+Note that ``catch()`` is simply a more convenient (and recommended) alternative to calling `then()`. That is, the following two invocations are equivalent:
 
 ```javascript
 promise.then(
