@@ -28,6 +28,13 @@ A Promise is in one of these states:
 * fulfilled: meaning that the operation completed successfully.
 * rejected: meaning that the operation failed.
 
+What makes Promises so useful for asynchronous functions (with one-off results) is that once a Promise is settled, it doesn’t change anymore. Furthermore, there are never any race conditions, because it doesn’t matter whether you invoke ``then()`` or ``catch()`` before or after a Promise is settled:
+
+* Reactions that are registered with a Promise before it is settled, are notified of the settlement once it happens.
+* Reactions that are registered with a Promise after it is settled, receive the cached settled value “immediately” (their invocations are queued as tasks).
+
+
+
 ### Status
 The ``Promise.status`` property, which is **code-inaccessible and private**, gives information about these states. Once a promise is rejected or fulfilled, this status gets permanently associated with it. 
 * This means a promise can succeed or fail only once. 
@@ -143,6 +150,17 @@ promise.then(function(result) {
 }).catch(function(error) {
   console.log('Error occurred!', error);
 });
+```
+
+Note that catch() is simply a more convenient (and recommended) alternative to calling then(). That is, the following two invocations are equivalent:
+
+```javascript
+promise.then(
+    null,
+    error => { /* rejection */ });
+
+promise.catch(
+    error => { /* rejection */ });
 ```
 
 ## Controlling Task Execution
@@ -296,6 +314,7 @@ TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-defini
 * https://www.sitepoint.com/preloading-images-in-parallel-with-promises/
 * https://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/
 * https://www.sitepoint.com/six-things-might-know-promises/
+* http://exploringjs.com/es6/ch_promises.html
 
 ## Notes
 1. <a name="callback-results"></a>https://www.sitepoint.com/six-things-might-know-promises/
