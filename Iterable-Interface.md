@@ -30,7 +30,7 @@ for (let item of iterable3) {
 }
 ```
 
-The [for-of](objects#forof) statement accepts any iterable object, thus providing an uniform iteration syntax to completely distinct data structures by making use of the Iterable interface they implement.
+The [for-of](Control-Structures#forof) statement accepts any iterable object, thus providing an uniform iteration syntax to completely distinct data structures by making use of the Iterable interface they implement.
 
 ## References
 * http://jsrocks.org/2015/09/javascript-iterables-and-iterators/
@@ -38,3 +38,4 @@ The [for-of](objects#forof) statement accepts any iterable object, thus providin
 
 ## Related
 * [Iterators](#iterators)
+* [Control Structures(Control-Structures)
