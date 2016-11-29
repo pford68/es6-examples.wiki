@@ -39,6 +39,7 @@ The [for-of](Control-Structures#forof) statement accepts any iterable object, th
 ## Iterators
 Iterator objects are objects that implement the Iterator interface--meaning that they must have a `next()` method that returns a result object in the `{ value: Any, done: Boolean }` format. The first call to `next()` returns the result of the first iteration (e.g. the item at 0th index in an array). The `done` property signals when the iterator has been exhausted and no more values are available.
 
+### Iterator Example
 ```javascript
 let iterable = ['a', 'b', 'c'];
 
