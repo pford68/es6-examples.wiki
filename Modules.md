@@ -2,6 +2,7 @@
 * [Creating](#creating)
 * [Exporting](#exporting)
 * [Importing](#importing)
+* [Structuring Modules](#structuring)
 * [Module Loaders](#module-loaders)
 
 ## Creating
@@ -59,9 +60,38 @@ There isn't much to this.  Just create a file and export the variables/functions
      myFunc();
      ```
 
+## Structuring
+### Re-export to extend
+A common JS pattern is to augment (mix extensions into) the original object, similar to how JQuery plugins work. However, modules do not merge like global namespace objects would. The recommended solution is to not mutate the original object, but rather export a new entity that provides the new functionality.[3](#reimport-to-extend)
+
+Original Class:  Calculator.js
+```javascript
+export class Calculator {
+  // Class body is unimportant in this example.
+}
+```
+
+Subclass:  ProgrammerCaclulator.js
+```javascript
+import { Calculator } from "./Calculator";
+
+class ProgrammerCalculator extends Calculator {
+   // Class body unimportant in this example
+}
+
+// Export the new extended calculator as Calculator
+export { ProgrammerCalculator as Calculator };
+
+```
+
+
 ## Module Loaders
 TBD
 
 ## References
 * http://exploringjs.com/es6/ch_modules.html
 * [Structuring ES6 Modules](http://www.jisaacks.com/how-i-structure-my-es6-modules/)
+* https://www.typescriptlang.org/docs/handbook/modules.html
+
+## Notes
+1. <a name="reimport-to-extend"></a>https://www.typescriptlang.org/docs/handbook/modules.html
