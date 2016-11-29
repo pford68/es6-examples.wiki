@@ -3,7 +3,7 @@
 * [Iterators](#iterators)
 
 ## Iterable Objects
-An object is deemed ``iterable`` if it has an implementation for the Symbol.iterator property. 
+An object is deemed ``iterable`` if it implements a ``Symbol.iterator`` method.  That method, in turn, must return an [Iterator](#iterators).
 
 * Some built-in types have Symbol.iterator property already implemented, including:
 
