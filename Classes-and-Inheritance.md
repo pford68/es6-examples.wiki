@@ -203,6 +203,7 @@ The .prototype of the extension must be an Object or null.
 
 You can also extend ``null``, though I'm not sure why you would want to.
 
+
 #### Example
 ```javascript
 class Square extends Polygon {
@@ -272,3 +273,6 @@ class myDate extends Date {
    eat(); // undefined...expected because eat is static, but it would happen here anyway.
    ```
 1. <a name="static-this"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static
+
+## Related
+* [Modules](#modules)
