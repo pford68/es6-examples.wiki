@@ -53,11 +53,6 @@ iterator.next(); // { value: undefined, done: true }
 for (let item of iterable) {
     console.log(item); // 'a', 'b', 'c'
 }
-
-// A crude illustration of for-of's inner workings:
-for (let _iterator = iterable[Symbol.iterator](), _result, item; _result = _iterator.next(), item = _result.value, !_result.done;) {
-    console.log(item); // 'a', 'b', 'c'
-}
 ```
 The example above shows two different ways to iterate through an Iterable object:
 
