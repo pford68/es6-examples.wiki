@@ -278,4 +278,4 @@ class myDate extends Date {
 1. <a name="static-this"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static
 
 ## Related
-* [Modules](#modules)
+* [Modules](modules)
