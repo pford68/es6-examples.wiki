@@ -46,4 +46,4 @@ The [for-of](Control-Structures#forof) statement accepts any iterable object, th
 * https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
 
 ## Related
-* [Control Structures(Control-Structures)
+* [Control Structures](Control-Structures)
