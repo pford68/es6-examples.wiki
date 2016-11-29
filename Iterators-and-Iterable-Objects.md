@@ -1,4 +1,9 @@
-## Iterables
+## Contents
+* [Iterable Objects](#iterable-objects)
+* [Iterable Interface](#iterable-interface)
+* [Iterators](#iterators)
+
+## Iterable Objects
 An object is deemed ``iterable`` if it has an implementation for the Symbol.iterator property. 
 
 * Some built-in types have Symbol.iterator property already implemented, including:
@@ -32,10 +37,13 @@ for (let item of iterable3) {
 
 The [for-of](Control-Structures#forof) statement accepts any iterable object, thus providing an uniform iteration syntax to completely distinct data structures by making use of the Iterable interface they implement.
 
+## Iterable Interface
+
+## Iterators
+
 ## References
 * http://jsrocks.org/2015/09/javascript-iterables-and-iterators/
 * https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
 
 ## Related
-* [Iterators](#iterators)
 * [Control Structures(Control-Structures)
