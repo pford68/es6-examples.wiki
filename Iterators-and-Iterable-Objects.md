@@ -57,8 +57,40 @@ for (let item of iterable) {
 ```
 The example above shows two different ways to iterate through an Iterable object:
 
-1. Obtain the object's Iterator, then keep calling `next()`` on that Iterator to obtain the next value in the object.
+1. Obtain the object's Iterator, then keep calling `next()` on that Iterator to obtain the next value in the object.
 1. Just use a ``for..of`` loop to iterate through the object, without having to get the Iterator yourself.
+
+
+### Implementing the Iterator Interface
+
+1. Create a `Symbol.iterator` method.
+1. Have that method return an Iterator object, that implements a `next()` method.
+1. That Iterator object's `next()` method should, in turn, return an object with:
+   1. A `value` property containing the value in the current iteration.
+   1. A Boolean `done` property indicating whether the Iterable object contains further values to iterator through.
+
+```javascript
+let iterable = {
+    0: 'a',
+    1: 'b',
+    2: 'c',
+    length: 3,
+    [Symbol.iterator]() {
+        let index = 0;
+        return {
+            next: () => {
+                let value = this[index];
+                let done = index >= this.length;
+                index++;
+                return { value, done };
+            }
+        };
+    }
+};
+for (let item of iterable) {
+    console.log(item); // 'a', 'b', 'c'
+}
+```
 
 ## References
 * http://jsrocks.org/2015/09/javascript-iterables-and-iterators/
