@@ -36,6 +36,9 @@ Now with spread operator, an array (like `args` above) can be passed to a functi
   myFunction(-1, ...args, 2, ...[3]);   // Equivalent to myFunction(-1, 0, 1, 2, 3)
   ```
 
+## Arrays
+
+
 ## Constructors
 Yes, the spread operator can now be used with constructors:
 
@@ -43,6 +46,9 @@ Yes, the spread operator can now be used with constructors:
 var dateFields = readDateFields(database);
 var d = new Date(...dateFields);
 ```
+
+## Spread vs. Rest
+Rest operator looks exactly like the spread syntax, and is used for destructuring arrays and objects. In a way, Rest elements are the opposite of spread elements - spread elements 'expands' an array into its elements, and rest elements collects multiple elements and 'condenses' into a single element. 
 
 ## References
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
