@@ -10,7 +10,7 @@ The spread operator (`...`) allows an expression to be expanded in places where 
 
 ### Example:  A better `apply()`
 
-`Function.prototype.apply` is frequently used to pass an array as the arguments to a function.
+`Function.prototype.apply` is frequently used to pass an array as the arguments to a function.  But with ES2015, you don't need to use `apply()` for that anymore.
 
 ```javascript
 function myFunction(x, y, z) { }
@@ -25,6 +25,17 @@ function myFunction(x, y, z) { }
 var args = [0, 1, 2];
 myFunction(...args);
 ```
+
+Now with spread operator, an array (like `args` above) can be passed to a function, and each of its elements will be used as a separate argument in the function call.
+
+* Note that any argument in the parameter list can use the spread operator, and it can be used multiple times in a function call:
+
+  ```javascript
+  function myFunction(v, w, x, y, z) { }
+  var args = [0, 1];
+  myFunction(-1, ...args, 2, ...[3]);   // Equivalent to myFunction(-1, 0, 1, 2, 3)
+  ```
+
 
 ## References
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
