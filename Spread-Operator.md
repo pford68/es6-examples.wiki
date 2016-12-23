@@ -73,7 +73,7 @@ var d = new Date(...dateFields);
 Rest operator looks exactly like the spread syntax, and is used for destructuring arrays and objects. In a way, Rest elements are the opposite of spread elements - spread elements 'expands' an array into its elements, and rest elements collects multiple elements and 'condenses' into a single element.  See [Rest Parameters](Rest-Parameters).
 
 ## Notes
-Note: Typically the spread operators in ES2015 goes one level deep while copying an array. Therefore, they are unsuitable for copying multidimensional arrays. It's the same case with `Object.assign()` and Object spread operators. 
+1. Typically the spread operators in ES2015 goes one level deep while copying an array. Therefore, they are unsuitable for copying multidimensional arrays. It's the same case with `Object.assign()` and Object spread operators. 
 
 Example:
 ```javascript
