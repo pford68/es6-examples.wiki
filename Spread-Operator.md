@@ -48,7 +48,11 @@ var d = new Date(...dateFields);
 ```
 
 ## Spread vs. Rest
-Rest operator looks exactly like the spread syntax, and is used for destructuring arrays and objects. In a way, Rest elements are the opposite of spread elements - spread elements 'expands' an array into its elements, and rest elements collects multiple elements and 'condenses' into a single element. 
+Rest operator looks exactly like the spread syntax, and is used for destructuring arrays and objects. In a way, Rest elements are the opposite of spread elements - spread elements 'expands' an array into its elements, and rest elements collects multiple elements and 'condenses' into a single element.  See [Rest Parameters](Rest-Parameters).
+
 
 ## References
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
+
+## Related
+* [Rest Parameters](Rest-Parameters)
