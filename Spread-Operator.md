@@ -48,6 +48,19 @@ Now with spread operator, an array (like `args` above) can be passed to a functi
 ## Arrays
 The spread operator can be used to make splicing, copying, joining, and adding elements to arrays simpler and more succinct.
 
+### Copying an array
+
+```javascript
+var arr = [1,2,3];
+var arr2 = [...arr]; // like arr.slice()
+arr2.push(4); 
+
+// arr2 becomes [1,2,3,4]
+// arr remains unaffected
+```
+
+### 
+
 ## Constructors
 Yes, the spread operator can now be used with constructors:
 
@@ -58,6 +71,16 @@ var d = new Date(...dateFields);
 
 ## Spread vs. Rest
 Rest operator looks exactly like the spread syntax, and is used for destructuring arrays and objects. In a way, Rest elements are the opposite of spread elements - spread elements 'expands' an array into its elements, and rest elements collects multiple elements and 'condenses' into a single element.  See [Rest Parameters](Rest-Parameters).
+
+## Notes
+Note: Typically the spread operators in ES2015 goes one level deep while copying an array. Therefore, they are unsuitable for copying multidimensional arrays. It's the same case with `Object.assign()` and Object spread operators. 
+
+Example:
+```javascript
+var a =[[1], [2], [3]];
+var b = [...a];
+b.shift().shift();// a is now [[], [2], [3]]
+```
 
 
 ## References
