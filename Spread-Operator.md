@@ -59,7 +59,15 @@ arr2.push(4);
 // arr remains unaffected
 ```
 
-### 
+### Joining Arrays
+
+Below, we are using `push()` to join two arrays, adding the second to the first (not creating a new array).  Previously this had to be done with `Array.prototype.push.apply(arr1, arr2)` to get the desired effect.
+
+```
+var arr1 = [0, 1, 2];
+var arr2 = [3, 4, 5];
+arr1.push(...arr2);     // arr1 is [0,1,2,3,4,5]
+```
 
 ## Constructors
 Yes, the spread operator can now be used with constructors:
