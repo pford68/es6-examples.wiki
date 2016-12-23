@@ -6,6 +6,15 @@ myFunction(...iterableObj);
 
 The spread operator (`...`) allows an expression to be expanded in places where multiple arguments (for function calls), multiple elements (for array literals) or multiple variables (for destructuring assignment) are expected.
 
+## Only for iterables
+
+Note that the spread operator can be applied only to iterable objects:
+
+```javascript
+var obj = {"key1":"value1"};
+var array = [...obj]; // TypeError: obj is not iterable
+```
+
 ## Function Calls
 
 ### Example:  A better `apply()`
