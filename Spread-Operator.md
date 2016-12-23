@@ -36,6 +36,13 @@ Now with spread operator, an array (like `args` above) can be passed to a functi
   myFunction(-1, ...args, 2, ...[3]);   // Equivalent to myFunction(-1, 0, 1, 2, 3)
   ```
 
+## Constructors
+Yes, the spread operator can now be used with constructors:
+
+```javascript
+var dateFields = readDateFields(database);
+var d = new Date(...dateFields);
+```
 
 ## References
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator
