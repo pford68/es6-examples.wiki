@@ -46,7 +46,7 @@ Now with spread operator, an array (like `args` above) can be passed to a functi
   ```
 
 ## Arrays
-
+The spread operator can be used to make splicing, copying, joining, and adding elements to arrays simpler and more succinct.
 
 ## Constructors
 Yes, the spread operator can now be used with constructors:
