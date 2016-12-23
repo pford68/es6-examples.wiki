@@ -76,6 +76,7 @@ Rest operator looks exactly like the spread syntax, and is used for destructurin
 1. Typically the spread operators in ES2015 goes one level deep while copying an array. Therefore, they are unsuitable for copying multidimensional arrays. It's the same case with `Object.assign()` and Object spread operators. 
 
    * Example:
+
      ```javascript
      var a =[[1], [2], [3]];
      var b = [...a];
