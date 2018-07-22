@@ -20,6 +20,14 @@ class Example {
 * Decorators will be applied in the order that you declare them.
 
 
+## Why Use Decorators?
+While functional composition is already possible in JavaScript (wrapper functions), it’s significantly more difficult — or even impossible — to apply the same techniques to other pieces of code (e.g. classes and class properties).
+
+The decorator proposal adds support for class and property decorators that can be used to resolve these issues, and future JavaScript versions will probably add decorator support for other troublesome areas of code.
+
+Decorators also allow for a cleaner syntax for applying these wrappers around your code, resulting in something that detracts less from the actual intention of what you’re writing.
+
+
 ## Notes
 1.<a name="es2018"></a>This is not an es2015 feature.  It is planned for a future ECMAScript release.
 1.<a name="draft"></a>Note: at the time of writing, the decorators are currently in “Stage 2 Draft” form, meaning that they are mostly finished but still subject to changes.
