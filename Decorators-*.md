@@ -2,11 +2,21 @@ They function like decorators in Python.  They have essentially the same syntax 
 
 
 ## Syntax
-They are prefixed with an `@` symbol and placed immediately before the code being decorated.[2](#draft)
+They are prefixed with an `@` symbol and placed immediately before the code being decorated, again like annotations.[2](#draft)  The decorator is followed by parentheses, which is a parameter list sent to the decorator.
 
+### Example
+```javascript
+@log()
+@immutable()
+class Example {
+  @time('demo')
+  doSomething() {
+    //
+  }
+}
+```
 
-
-It’s possible to use as many decorators on the same piece of code as you desire, and they’ll be applied in the order that you declare them.
+* You can use as many decorators on the same piece of code as you desire, and they’ll be applied in the order that you declare them.
 
 
 ## Notes
