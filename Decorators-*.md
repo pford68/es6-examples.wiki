@@ -1,3 +1,9 @@
+## Contents
+* [Introduction](#introduction)
+* [Syntax](#syntax)
+* [Why Use Decorators?](#why-use-decorators)
+* [Transpiling](#transpiling)
+
 ## Introduction
 They function like decorators in Python.  They have essentially the same syntax as Java annotations, but their function is more about AOP.[1](#es2018)  Decorators are actually nothing more than functions that return another function, and that are called with the appropriate details of the item being decorated. These decorator functions are evaluated once when the program first runs, and the decorated code is replaced with the return value.
 
@@ -36,9 +42,36 @@ The decorator proposal adds support for class and property decorators that can b
 Decorators also allow for a cleaner syntax for applying these wrappers around your code, resulting in something that detracts less from the actual intention of what you’re writing.
 
 
+## Transpiling
+I used the following:
+```json
+  "devDependencies": {
+    "@babel/core": "^7.0.0-beta.54",
+    "@babel/plugin-proposal-decorators": "^7.0.0-beta.54",
+    "@babel/preset-env": "^7.0.0-beta.54",
+    "babelify": "^9.0.0",
+    "browserify": "^16.2.2",
+    ...
+    "watchify": "^3.11.0"
+  }
+```
+
+### `.babelrc` file
+```
+{
+  "presets": ["@babel/preset-env"],
+  "plugins": [
+    ["@babel/plugin-proposal-decorators", { "legacy": true }]
+  ]
+}
+```
+* Note that browserify stalled until I added `{"legacy": true}` to `@babel/plugin-proposal-decorators`, as mentioned [here](https://babeljs.io/docs/en/next/babel-plugin-proposal-decorators.html#legacy).
+
 ## Notes
 1. <a name="es2018"></a>This is not an es2015 feature.  It is planned for a future ECMAScript release.
 1. <a name="draft"></a>Note: at the time of writing, the decorators are currently in “Stage 2 Draft” form, meaning that they are mostly finished but still subject to changes.
 
+
 ## References
 * https://www.sitepoint.com/javascript-decorators-what-they-are/
+* https://babeljs.io/docs/en/next/babel-plugin-proposal-decorators.html#legacy
