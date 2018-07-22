@@ -16,7 +16,8 @@ class Example {
 }
 ```
 
-* You can use as many decorators on the same piece of code as you desire, and they’ll be applied in the order that you declare them.
+* You can use as many decorators on the same piece of code as you desire.
+* Decorators will be applied in the order that you declare them.
 
 
 ## Notes
