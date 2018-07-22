@@ -3,6 +3,7 @@
 * [Syntax](#syntax)
 * [Why Use Decorators?](#why-use-decorators)
 * [Transpiling](#transpiling)
+* [Linting](#linting)
 * [Example](#example)
 * [Notes](#notes)
 * [References](#references)
