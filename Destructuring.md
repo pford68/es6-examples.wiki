@@ -1,7 +1,7 @@
 In essence, the ECMAScript 6 (ES2015) destructuring assignment allows you to extract individual items from arrays or objects and place them into variables using a shorthand syntax. 
 
 ## Syntax
-### Destructuring an array
+### Destructuring arrays
 When destructuring arrays into new variables (assigning the values to new variables), the new variables go in **brackets**:
 
 For example:
