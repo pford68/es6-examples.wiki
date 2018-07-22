@@ -45,6 +45,10 @@ The decorator proposal adds support for class and property decorators that can b
 Decorators also allow for a cleaner syntax for applying these wrappers around your code, resulting in something that detracts less from the actual intention of what you’re writing.
 
 
+## Linting
+JSHint doesn't seem to support decorators yet, and they only way to suppress the linting errors about `@` seems to be to ignore the line.  
+
+
 ## Transpiling
 I used the following:
 ```
