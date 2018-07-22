@@ -25,6 +25,7 @@ class Example {
 
 * You can use as many decorators on the same piece of code as you desire.
 * Decorators will be applied in the order that you declare them.
+* The parentheses are optional.
 
 
 ## Why Use Decorators?
