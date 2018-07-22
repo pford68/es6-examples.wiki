@@ -64,6 +64,8 @@ console.log(first, second, third);
 { a, b, c } = myObject;
 ```
 
+You can’t start a statement with a curly brace because it that begins code blocks.
+
 
 ## References
 * https://www.sitepoint.com/es6-destructuring-assignment/
