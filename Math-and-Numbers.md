@@ -1,6 +1,10 @@
 ## New Methods
 These are all static methods of `Number`.
 
+### `Number.isInteger()`
+Returns true/false for whether the specified value is an integer. 
+
+
 ### `Number.isFinite(value)`
 For this reason, in ECMAScript 6 there’s a method called isFinite() that belongs to Number. Its syntax is the following:
 
