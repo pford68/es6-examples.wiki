@@ -77,6 +77,51 @@ console.log(first, second, third);
 You can’t start a statement with a curly brace because it that begins code blocks.
 
 ## Uses
+### Easier Declaration
+Variables can be declared without explicitly defining each value:
+
+```javascript
+// ES5
+var a = 'one', b = 'two', c = 'three';
+
+// ES6
+const [a, b, c] = ['one', 'two', 'three'];
+```
+
+### Variable Value Swapping
+Swapping values in ES5 requires a temporary third variable, but it’s far simpler with destructuring:
+
+```javascript
+var a = 1, b = 2;
+
+// ES5 swap
+var temp = a;
+a = b;
+b = temp;
+
+// a = 2, b = 1
+
+// ES6 swap back
+[a, b] = [b, a];
+
+// a = 1, b = 2
+You’re not limited to two variables; any number of items can be rearranged, e.g.
+
+// rotate left
+[b, c, d, e, a] = [a, b, c, d, e];
+```
+
+### Returning Multiple Values from a Function
+Functions can only return one value, but that can be a complex object or multi-dimensional array. Destructuring assignment makes this more practical, e.g.
+
+```javascript
+function f() {
+  return [1, 2, 3];
+}
+
+const [a, b, c] = f();
+// a = 1, b = 2, c = 3
+```
 
 
 ## References
