@@ -44,7 +44,7 @@ Decorators also allow for a cleaner syntax for applying these wrappers around yo
 
 ## Transpiling
 I used the following:
-```json
+```
   "devDependencies": {
     "@babel/core": "^7.0.0-beta.54",
     "@babel/plugin-proposal-decorators": "^7.0.0-beta.54",
