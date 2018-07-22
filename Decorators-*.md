@@ -1,5 +1,5 @@
 ## Contents
-* [Introduction](#introduction)
+* [What are they?](#what-are-they)
 * [Syntax](#syntax)
 * [Why Use Decorators?](#why-use-decorators)
 * [Transpiling](#transpiling)
@@ -7,7 +7,7 @@
 * [Notes](#notes)
 * [References](#references)
 
-## Introduction
+## What are they?
 They function like decorators in Python.  They have essentially the same syntax as Java annotations, but their function is more about AOP.[1](#es2018)  Decorators are actually nothing more than functions that return another function, and that are called with the appropriate details of the item being decorated. These decorator functions are evaluated once when the program first runs, and the decorated code is replaced with the return value.
 
 * They are functions that return other functions, wrapping the annotated (decorated) function.
