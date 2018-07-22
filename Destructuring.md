@@ -7,6 +7,7 @@
 * [Uses](#uses)
    * [Easier Declaration](#easier-declaration)
    * [Variable Value Swapping](#variable-value-swapping)
+   * [Returning Multiple Values from a Function](#returning-multiple-values-from-a-function)
    * [Regular Expression Handling](#regular-expression-handling)
    * [`For-of` Iteration](#for-of-iteration)
 
