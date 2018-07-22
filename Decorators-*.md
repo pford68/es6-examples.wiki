@@ -37,8 +37,8 @@ Decorators also allow for a cleaner syntax for applying these wrappers around yo
 
 
 ## Notes
-1.<a name="es2018"></a>This is not an es2015 feature.  It is planned for a future ECMAScript release.
-1.<a name="draft"></a>Note: at the time of writing, the decorators are currently in “Stage 2 Draft” form, meaning that they are mostly finished but still subject to changes.
+1. <a name="es2018"></a>This is not an es2015 feature.  It is planned for a future ECMAScript release.
+1. <a name="draft"></a>Note: at the time of writing, the decorators are currently in “Stage 2 Draft” form, meaning that they are mostly finished but still subject to changes.
 
 ## References
 * https://www.sitepoint.com/javascript-decorators-what-they-are/
