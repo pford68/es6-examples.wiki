@@ -1,3 +1,35 @@
+## New Methods
+### `String.prototype.startsWith()`
+* Takes a String as input.
+* Returns true/false
+### `String.prototype.endsWith()`
+* Takes a String as input.
+* Returns true/false
+### `String.prototype.includes()`
+Basically like Java's `String.contains()`
+* Takes a string as input.
+* Returns true/false for whether the input string is contained in the calling string.
+
+#### Syntaz
+```javascript
+String.prototype.includes(searchString[, position]);
+```
+
+#### Example
+```javascript
+const str = 'Hello everybody, my name is Aurelio De Rosa.';
+let result = str.includes('Aurelio');
+
+// prints "true"
+console.log(result);
+
+result = str.includes('Hello', 10);
+
+// prints "false"
+console.log(result);
+```
+
+
 ## Template Strings
 String interpolation for JavaScript
 
