@@ -16,7 +16,7 @@
 
 
 ### Browserify
-To convert ES6 to usable JavaScript, use the Babelify transform with Browserify.  You can configure `babelify` in the gulp files or in `.babelrc`.
+To convert ES6 to usable JavaScript, use the Babelify transform with Browserify.  You can configure `babelify` in the gulp files or in `.babelrc`.  
 
 #### `.babelrc` example
 ```json
@@ -25,12 +25,17 @@ To convert ES6 to usable JavaScript, use the Babelify transform with Browserify.
 }      
 ```
 
-#### Gulp file example
-```javascript
-bundler = watchify(browserify(opts), {poll: true})
-    .transform('babelify', { presets: ["@babel/preset-env"]})
-    .on('update', bundle);
-```
+* If you configure babel in `.babelrc`, babeilify needs no other configuration in gulp files:[1](#babelify)
+
+   ```javascript
+   bundler = watchify(browserify(opts), {poll: true})
+    .transform('babelify')
+    .on('update', bundle)
+    .on('error', e => {
+        console.log(e.message);
+        bundler.emit('end');
+    });
+   ```
 
 
 ### BrowserSync Configuration
@@ -59,6 +64,13 @@ For lite-server, I add a "dev" property to "scripts" in package.json  Then to ru
 In this bs-config, we have the server serve from the ``build`` directory, and I have BrowserSync watch that directory (not ``src``) for changes.
 
 
+## Notes
+1. <a name="babelify"></a>Configuring babelify without `.babelrc` looks like this,  in a Gulp file:
+   ```javascript
+   bundler = watchify(browserify(opts), {poll: true})
+    .transform('babelify', { presets: ["@babel/preset-env"]})
+    .on('update', bundle);
+   ```
 
 ## References
 * [SitePoint Links](https://www.sitepoint.com/?s=ecmascript+6)
