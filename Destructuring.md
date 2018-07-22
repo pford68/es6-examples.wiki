@@ -53,5 +53,17 @@ console.log(first, second, third);
    * The key matches a key in the object.
    * The variable is assigned the value of the matching key (the key that matches its key) in the object.
 
+### Use parentheses around the destructuring statement if variables are already declared
+```javascript
+// THIS WORKS
+({ a, b, c } = myObject);
+```
+
+#### The following would throw an error:
+```javascript
+{ a, b, c } = myObject;
+```
+
+
 ## References
 * https://www.sitepoint.com/es6-destructuring-assignment/
