@@ -123,6 +123,52 @@ const [a, b, c] = f();
 // a = 1, b = 2, c = 3
 ```
 
+### Regular Expression Handling
+Regular expressions functions such as `match` return an array of matched items, which can form the source of a destructuring assignment:
+
+```javascript
+const [a, b, c, d] = 'one two three'.match(/\w+/g);
+
+// a = 'one', b = 'two', c = 'three', d = undefined
+```
+
+### `For-of` Iteration
+Consider an array of book information:
+
+```javascript
+const books = [
+  {
+    title: 'Full Stack JavaScript',
+    author: 'Colin Ihrig and Adam Bretz',
+    url: 'http://www.sitepoint.com/store/full-stack-javascript-development-mean/'
+  },
+  {
+    title: 'JavaScript: Novice to Ninja',
+    author: 'Darren Jones',
+    url: 'http://www.sitepoint.com/store/leaern-javascript-novice-to-ninja/'
+  },
+  {
+    title: 'Jump Start CSS',
+    author: 'Louis Lazaris',
+    url: 'http://www.sitepoint.com/store/jump-start-css/'
+  },
+];
+```
+
+The ES6 `for-of` is similar to `for-in`, except that it extracts each value rather than the index/key, e.g.
+```javascript
+for (const b of books) {
+  console.log(b.title + ' by ' + b.author + ': ' + b.url);
+}
+```
+
+Destructuring assignment provides further enhancements, e.g.
+```javascript
+for (const {title, author, url} of books) {
+  console.log(title + ' by ' + author + ': ' + url);
+}
+```
+
 
 ## References
 * https://www.sitepoint.com/es6-destructuring-assignment/
