@@ -23,8 +23,9 @@ const [one, ...two] = myArray;
 ```
 
 ### Destructuring objects
-When destructuring objects, the new variables go in **braces**:
+When destructuring objects, the new variables go in **braces**.
 
+#### This example assigns each value to the variable that matches the key
 ```javascript
 var myObject = {
   one:   'a',
@@ -34,6 +35,23 @@ var myObject = {
 
 const {one, two, three} = myObject;
 // one = 'a', two = 'b', three = 'c'
+
+#### We can also assign properties to variables with any name
+```javascript
+const myObject = {
+    firstName:   'a1',
+    lastName:   'b1',
+    middle: 'c1'
+};
+
+// ES6 destructuring example
+const {firstName: first, lastName: second, middle: third} = myObject;
+console.log(first, second, third);
+```
+* Note that, in the variable declarations, the new variables are in key/value pairs:
+   * The new variable is the value.
+   * The key matches a key in the object.
+   * The variable is assigned the value of the matching key (the key that matches its key) in the object.
 
 ## References
 * https://www.sitepoint.com/es6-destructuring-assignment/
