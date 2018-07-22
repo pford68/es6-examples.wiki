@@ -67,6 +67,55 @@ I used the following:
 ```
 * Note that browserify stalled until I added `{"legacy": true}` to `@babel/plugin-proposal-decorators`, as mentioned [here](https://babeljs.io/docs/en/next/babel-plugin-proposal-decorators.html#legacy).
 
+## Example
+### decorators.js
+```javascript
+/**
+ *  Decorators for use in the examples
+ */
+'use strict';
+
+function log(target, name, descriptor) {
+    const original = descriptor.value;
+    if (typeof original === 'function') {
+        descriptor.value = function(...args) {
+            console.log(`Arguments: ${args}`);
+            try {
+                const result = original.apply(this, args);
+                console.log(`Result: ${result}`);
+                return result;
+            } catch (e) {
+                console.log(`Error: ${e}`);
+                throw e;
+            }
+        };
+    }
+    return descriptor;
+}
+
+export { log };
+```
+
+### decorator-test.js
+Importing and using the `log` decorator above:
+```javascript
+import { log } from './decorators'
+
+class Example {
+    @log
+    sum(a, b) {
+        return a + b;
+    }
+}
+
+const e = new Example();
+e.sum(11, 5);
+// Arguments: 11,5
+// Result: 16
+```
+
+
+
 ## Notes
 1. <a name="es2018"></a>This is not an es2015 feature.  It is planned for a future ECMAScript release.
 1. <a name="draft"></a>Note: at the time of writing, the decorators are currently in “Stage 2 Draft” form, meaning that they are mostly finished but still subject to changes.
