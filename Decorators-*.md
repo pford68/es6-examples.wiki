@@ -9,7 +9,7 @@ The only types of decorator that are currently supported are on classes and memb
 
 
 ## Syntax
-They are prefixed with an `@` symbol and placed immediately before the code being decorated, again like annotations.[2](#draft)  The decorator is followed by parentheses, which is a parameter list sent to the decorator.
+They are prefixed with an `@` symbol and placed immediately before the code being decorated, again like annotations.[2](#draft)  The decorator is followed **optionally** by parentheses, which is a parameter list sent to the decorator.
 
 ### Example
 ```javascript
