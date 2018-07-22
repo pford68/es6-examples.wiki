@@ -85,3 +85,6 @@ Strings can span multiple lines if they are enclosed in single backticks.
 `In JavaScript this is
  not legal.`;
 ```
+
+## References
+* https://www.sitepoint.com/es6-string-methods-string-prototype/
