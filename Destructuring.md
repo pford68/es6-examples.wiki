@@ -5,6 +5,10 @@
       * [Rest operator](#rest-operator)
    * [Objects](#destructuring-objects)
 * [Uses](#uses)
+   * [Easier Declaration](#easier-declaration)
+   * [Variable Value Swapping](#variable-value-swapping)
+   * [Regular Expression Handling](#regular-expression-handling)
+   * [`For-of` Iteration](#for-of-iteration)
 
 In essence, the ECMAScript 6 (ES2015) destructuring assignment allows you to extract individual items from arrays or objects and place them into variables using a shorthand syntax. 
 
