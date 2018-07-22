@@ -1,4 +1,11 @@
-They function like decorators in Python.  They have essentially the same syntax as Java annotations, but their function is more about AOP.[1](#es2018)
+## Introduction
+They function like decorators in Python.  They have essentially the same syntax as Java annotations, but their function is more about AOP.[1](#es2018)  Decorators are actually nothing more than functions that return another function, and that are called with the appropriate details of the item being decorated. These decorator functions are evaluated once when the program first runs, and the decorated code is replaced with the return value.
+
+* They are functions that return other functions, wrapping the annotated (decorated) function.
+* They are applied like Python decorators or Java annotations.
+
+### Currently only supported for classes and class members
+The only types of decorator that are currently supported are on classes and members of classes. This includes properties, methods, getters, and setters.
 
 
 ## Syntax
