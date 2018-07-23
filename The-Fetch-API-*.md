@@ -113,7 +113,17 @@ submitBtn.addEventListener('click', submitGist);
 
 
 ### Setting Headers
+To set the request headers:
+1. Create a Headers object, and call `append()` on it to add header key/value pairs.
+1. Create a Request object, and add the Headers object to the "headers" option.
+1. Pass the Request object to `fetch()`.
 
+Here’s how to ask for JSON content only with the 'Accept' header:
+```javascript
+const headers = new Headers();
+headers.append('Accept', 'application/json');
+const request = new Request(URL, { method: 'GET', cache: 'reload', headers: headers });
+```
 
 
 ## Error Handling
