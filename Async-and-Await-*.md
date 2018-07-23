@@ -135,6 +135,9 @@ await Promise.all(alltodo);
 This has the benefit of running tasks in parallel, but it’s not possible to pass the result of one iteration to another, and mapping large arrays could be computationally expensive.
 
 
+## Error handling
+`async` functions will silently exit if you omit a `try/catch` around any `await` which fails. If you have a long set of asynchronous `await` commands, you may need multiple try/catch blocks.
+
 
 ## Notes
 1. <a name="1"></a>The purpose of async/await functions is to simplify the behavior of using promises synchronously and to perform some behavior on a group of Promises. Just as Promises are similar to structured callbacks, async/await is similar to combining generators and promises.
