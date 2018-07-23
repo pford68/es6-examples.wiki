@@ -56,3 +56,4 @@ JSON.stringify(user);
 
 ## References
 * https://www.sitepoint.com/preparing-ecmascript-6-symbols-uses/
+* https://www.sitepoint.com/es6-symbols-uses/
