@@ -7,8 +7,12 @@ The fetch method only has one mandatory argument, which is the URL of the resour
 
 ```javascript
 fetch('https://www.reddit.com/r/javascript/top/.json?limit=5')
-.then(res => console.log(res));
+.then(res => res.json())
+.then(json => console.log(json));
 ```
+
+* `fetch()` returns a Promise that returns a Response object when the Promise is fulfilled.
+* The Response object has a `json()` method that returns the json when the Promise is fulfilled.
 
 
 ## References
