@@ -1,10 +1,10 @@
 ## Contents
 * [Description](#description)
 * [Syntax](#syntax)
+   * [Setting the HTTP Method](#setting-the-http-method)
+      * [POST requests](#post-requests)
+   * [Setting Headers](#setting-headers)
 * [Error Handling](#error-handling)
-* [Setting the HTTP Method](#setting-the-http-method)
-   * [POST requests](#post-requests)
-* [Setting Headers](#setting-headers)
 * [References](#references)
 * [Related](#related)
 
@@ -44,18 +44,15 @@ fetchTopFive('javascript');
 * Then we use `await` to retrieve the JSON from the response.
 
 
-## Error Handling
 
-
-
-## Setting the HTTP Method
+### Setting the HTTP Method
 To configure the request method, you can pass a `Request` object to the `fetch()` function. T
 
 * The first argument to the Request constructor is the request URL
 * The second argument is an option object that configures the request.
   * The "method" property contains the HTTP method.
 
-### Example
+#### Example
 ```javascript
 async function fetchTopFive(sub) {
   const URL = `https://www.reddit.com/r/${sub}/top/.json?limit=5`;
@@ -74,12 +71,12 @@ async function fetchTopFive(sub) {
 fetchTopFive('javascript');
 ```
 
-### POST requests
+#### POST requests
 * Pass a Request object to `fetch()`.
 * Set the "method" option to `POST`.
 * To post JSON, stringify it and pass it in the "body" option.
 
-#### Example: creating a GitHub Gist
+##### Example: creating a GitHub Gist
 ```javascript
 function createGist(opts) {
   ChromeSamples.log('Posting request to GitHub API...');
@@ -115,7 +112,11 @@ submitBtn.addEventListener('click', submitGist);
 ```
 
 
-## Setting Headers
+### Setting Headers
+
+
+
+## Error Handling
 
 
 ## References
