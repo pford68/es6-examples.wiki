@@ -74,6 +74,16 @@ async function connect() {
 (async () => { await connect(); })();
 ```
 
+* `await` effectively makes each call appear as though it’s synchronous, while not holding up JavaScript’s single processing thread. 
+* In addition, async functions always return a Promise so they, in turn, can be called by other async functions.
+
+
+## `async/await` benefits
+* The syntax is cleaner. There are fewer brackets and less to get wrong.
+* Debugging is easier. Breakpoints can be set on any await statement.
+* Error handling is better. try/catch blocks can be used in the same way as synchronous code.
+* Support is good. It’s implemented in all browsers (except IE and Opera Mini) and Node 7.6+.
+
 
 
 ## Notes
