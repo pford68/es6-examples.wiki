@@ -1,4 +1,4 @@
-Promises can be daunting, so ES2017 introduced async and await. While it may only be syntactical sugar, it makes Promises far sweeter, and you can avoid `.then()` chains altogether.
+Promises can be daunting, so ES2017 introduced async and await. While it may only be syntactical sugar, it makes Promises far sweeter, and you can avoid `.then()` chains altogether.[1](#1)
 
 ## The `async` keyword
 The `async` function declaration defines an asynchronous function, which returns an `AsyncFunction` object. An asynchronous function is a function which operates asynchronously via the event loop, using an implicit `Promise` to return its result. But the syntax and structure of your code using async functions is much more like using standard synchronous functions.
@@ -64,6 +64,11 @@ async function connect() {
 // run connect (self-executing async function)
 (async () => { await connect(); })();
 ```
+
+## Notes
+1. <a name="1"></a>The purpose of async/await functions is to simplify the behavior of using promises synchronously and to perform some behavior on a group of Promises. Just as Promises are similar to structured callbacks, async/await is similar to combining generators and promises.
+
+
 
 ## References
 * https://www.sitepoint.com/flow-control-callbacks-promises-async-await/
