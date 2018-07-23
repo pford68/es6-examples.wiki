@@ -7,6 +7,7 @@
 * [Transpiling](#transpiling)
 * [Notes](#notes)
 * [References](#references)
+* [Related](#related)
 
 
 ## Description
@@ -151,7 +152,18 @@ This has the benefit of running tasks in parallel, but it’s not possible to pa
 `async` functions will silently exit if you omit a `try/catch` around any `await` which fails. If you have a long set of asynchronous `await` commands, you may need multiple try/catch blocks.
 
 ## Transpiling
-
+Using babelify 7.x:
+1. Install `@babel/plugin-transform-async-to-generator`
+1. Add `@babel/plugin-transform-async-to-generator` to "plugins" in `.babelrc`.
+   ```json
+   {
+     "presets": ["@babel/preset-env"],
+     "plugins": [
+       ["@babel/plugin-proposal-decorators", { "legacy": true }],
+       "@babel/plugin-transform-async-to-generator"
+     ]
+   }
+   ```
 
 
 ## Notes
