@@ -1,3 +1,14 @@
+## Contents
+* [Description](#description)
+* [Error Handling](#error-handling)
+* [Setting the HTTP Method](#setting-the-http-method)
+   * [POST requests](#post-requests)
+* [Setting Headers](#setting-headers)
+* [References](#references)
+* [Related](#related)
+
+
+## Description
 [The Fetch API is not part of ES2015, but it is still relatively new, so I am including it here.]
 
 `XMLHttpRequest` is slowly being superseded by the Fetch API. The Fetch API is Promise-based, which enables a cleaner, more concise syntax and avoids callback hell.  The Fetch API provides a `fetch()` method defined on the window object, which you can use to perform requests. This method returns a Promise that you can use to retrieve the response of the request.
@@ -36,7 +47,7 @@ fetchTopFive('javascript');
 
 
 
-## Set the request method
+## Set the HTTP Method
 To configure the request method, you can pass a `Request` object to the `fetch()` function. T
 
 * The first argument to the Request constructor is the request URL
