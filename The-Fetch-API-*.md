@@ -3,7 +3,8 @@
 * [Syntax](#syntax)
    * [Setting the HTTP Method](#setting-the-http-method)
       * [POST requests](#post-requests)
-   * [Setting Headers](#setting-headers)
+   * [Setting Request Headers](#setting-request-headers)
+   * [Reading Response Headers](#reading-response-headers)
 * [Error Handling](#error-handling)
 * [References](#references)
 * [Related](#related)
@@ -112,7 +113,7 @@ submitBtn.addEventListener('click', submitGist);
 ```
 
 
-### Setting Headers
+### Setting Request Headers
 To set the request headers:
 1. Create a Headers object, and call `append()` on it to add header key/value pairs.
 1. Create a Request object, and add the Headers object to the "headers" option.
@@ -123,6 +124,13 @@ Here’s how to ask for JSON content only with the 'Accept' header:
 const headers = new Headers();
 headers.append('Accept', 'application/json');
 const request = new Request(URL, { method: 'GET', cache: 'reload', headers: headers });
+```
+
+### Reading Response Headers
+You also can access the response headers. from the "headers" property of the Response object, but keep in mind that they’re read-only values.
+
+```javascript
+fetch(request).then(response => console.log(response.headers));
 ```
 
 
