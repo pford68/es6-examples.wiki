@@ -62,6 +62,46 @@ async function fetchTopFive(sub) {
 fetchTopFive('javascript');
 ```
 
+### POST requests
+* Pass a Request object to `fetch()`.
+* Set the "method" option to `POST`.
+* To post JSON, stringify it and pass it in the "body" option.
+
+#### Example: creating a GitHub Gist
+```javascript
+function createGist(opts) {
+  ChromeSamples.log('Posting request to GitHub API...');
+  fetch('https://api.github.com/gists', {
+    method: 'post',
+    body: JSON.stringify(opts)
+  }).then(function(response) {
+    return response.json();
+  }).then(function(data) {
+    ChromeSamples.log('Created Gist:', data.html_url);
+  });
+}
+
+function submitGist() {
+  var content = document.querySelector('textarea').value;
+  if (content) {
+    createGist({
+      description: 'Fetch API Post example',
+      public: true,
+      files: {
+        'test.js': {
+          content: content
+        }
+      }
+    });
+  } else {
+    ChromeSamples.log('Please enter in content to POST to a new Gist.');
+  }
+}
+
+var submitBtn = document.querySelector('button');
+submitBtn.addEventListener('click', submitGist);
+```
+
 
 ## Set headers
 
@@ -70,6 +110,7 @@ fetchTopFive('javascript');
 * https://www.sitepoint.com/introduction-to-the-fetch-api/
 * https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 * https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch
+* https://googlechrome.github.io/samples/fetch-api/fetch-post.html
 
 
 ## Related
