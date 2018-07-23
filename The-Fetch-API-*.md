@@ -13,6 +13,23 @@ fetch('https://www.reddit.com/r/javascript/top/.json?limit=5')
 
 * `fetch()` returns a Promise that returns a Response object when the Promise is fulfilled.
 * The Response object has a `json()` method that returns the json when the Promise is fulfilled.
+* `json()` returns a promise because HTTP allows you to stream content to the client chunk by chunk, so even if the browser receives a response from the server, the content body might not all be there yet.
+
+### Works with `async/await`
+```javascript
+async function fetchTopFive(sub) {
+  const URL = `https://www.reddit.com/r/${sub}/top/.json?limit=5`;
+  const fetchResult = fetch(URL)
+  const response = await fetchResult;
+  const jsonData = await response.json();
+  console.log(jsonData);
+}
+
+fetchTopFive('javascript');
+```
+
+* Above we make the request using `fetch()`.
+* Then we use `await` to retrieve the JSON from the response.
 
 
 ## References
