@@ -36,8 +36,34 @@ fetchTopFive('javascript');
 
 
 
-## Set the Request Method and Headers
+## Set the request method
+To configure the request method, you can pass a `Request` object to the `fetch()` function. T
 
+* The first argument to the Request constructor is the request URL
+* The second argument is an option object that configures the request.
+  * The "method" property contains the HTTP method.
+
+### Example
+```javascript
+async function fetchTopFive(sub) {
+  const URL = `https://www.reddit.com/r/${sub}/top/.json?limit=5`;
+  try {
+    const fetchResult = fetch(
+      new Request(URL, { method: 'GET', cache: 'reload' })
+    );
+    const response = await fetchResult;
+    const jsonData = await response.json();
+    console.log(jsonData);
+  } catch(e){
+    throw Error(e);
+  }
+}
+
+fetchTopFive('javascript');
+```
+
+
+## Set headers
 
 
 ## References
