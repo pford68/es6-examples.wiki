@@ -47,7 +47,7 @@ fetchTopFive('javascript');
 
 
 
-## Set the HTTP Method
+## Setting the HTTP Method
 To configure the request method, you can pass a `Request` object to the `fetch()` function. T
 
 * The first argument to the Request constructor is the request URL
@@ -114,7 +114,7 @@ submitBtn.addEventListener('click', submitGist);
 ```
 
 
-## Set headers
+## Setting Headers
 
 
 ## References
