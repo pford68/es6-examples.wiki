@@ -1,6 +1,14 @@
 Promises can be daunting, so ES2017 introduced async and await. While it may only be syntactical sugar, it makes Promises far sweeter, and you can avoid `.then()` chains altogether. Consider the Promise-based example below.
 
-### Promise Exaple
+## Syntax
+
+```javascript
+async function name([param[, param[, ... param]]]) {
+   statements
+}
+```
+
+### Promise Example
 ```javascript
 Consider the Promise-based example below:
 
@@ -53,6 +61,7 @@ async function connect() {
 ## References
 * https://www.sitepoint.com/flow-control-callbacks-promises-async-await/
 * https://github.com/babel/babel/issues/7113
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
 
 ## Related
 * [Promises](promises)
