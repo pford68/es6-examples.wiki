@@ -24,13 +24,20 @@ fetch('https://www.reddit.com/r/javascript/top/.json?limit=5')
 .then(res => res.json())
 .then(json => console.log(json));
 ```
-* `fetch()` takes the requested URL as the first parameter.
-* Optionally, `fetch()` takes a Request object, which configures the request (e.g., setting the HTTP method), as a second parameter.
+
 * `fetch()` returns a Promise that returns a Response object when the Promise is fulfilled.
 * The Response object has a `json()` method that returns the json when the Promise is fulfilled.
 * `json()` returns a promise because HTTP allows you to stream content to the client chunk by chunk, so even if the browser receives a response from the server, the content body might not all be there yet.
 * Pass a Request object to `fetch()` to set the HTTP method or to set headers.
    * The Request and Response follow the HTTP specification closely.
+
+### Parameters
+* `fetch()` can take the URL string as the sole parameter for simple GET requests.
+* Optionally, `fetch()` can take a Request object to configure the request (e.g., setting the HTTP method).
+
+#### The Request constructor 
+* Takes a URL for the first parameter.
+* Takes a simple object for setting request properties, as the second parameter.
 
 ### Works with `async/await`
 ```javascript
