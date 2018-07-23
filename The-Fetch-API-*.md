@@ -32,5 +32,13 @@ fetchTopFive('javascript');
 * Then we use `await` to retrieve the JSON from the response.
 
 
+## Error Handling
+
+
+
+## Set the Request Method and Headers
+
+
+
 ## References
 * https://www.sitepoint.com/introduction-to-the-fetch-api/
