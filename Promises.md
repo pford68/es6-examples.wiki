@@ -333,3 +333,6 @@ TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-defini
 1. <a name="callback-results"></a>https://www.sitepoint.com/six-things-might-know-promises/
 1. <a name="resolve-not-immediate"></a>https://www.sitepoint.com/six-things-might-know-promises/
 1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
+
+## Related
+* [Async/Await](#async-and-await)
