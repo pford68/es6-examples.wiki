@@ -52,6 +52,7 @@ async function connect() {
 
 ## References
 * https://www.sitepoint.com/flow-control-callbacks-promises-async-await/
+* https://github.com/babel/babel/issues/7113
 
 ## Related
 * [Promises](promises)
