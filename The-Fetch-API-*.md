@@ -1,6 +1,8 @@
 ## Contents
 * [Description](#description)
 * [Syntax](#syntax)
+   * [Parameters](#parameters)
+      * [The Request constructor](#the-request-constructor)
    * [`async`/`await`](#works-with-asyncawait)
    * [Setting the HTTP Method](#setting-the-http-method)
       * [POST requests](#post-requests)
