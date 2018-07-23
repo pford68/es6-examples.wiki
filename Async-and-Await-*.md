@@ -84,6 +84,9 @@ async function connect() {
 * Error handling is better. try/catch blocks can be used in the same way as synchronous code.
 * Support is good. It’s implemented in all browsers (except IE and Opera Mini) and Node 7.6+.
 
+### Caveats
+* `async/await` still relies on Promises, which ultimately rely on callbacks. You’ll need to understand how Promises work.
+* `Promise.all()` is more efficient than using a series of unrelated `await` commands.
 
 
 ## Notes
