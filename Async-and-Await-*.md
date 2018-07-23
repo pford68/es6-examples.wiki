@@ -69,6 +69,12 @@ async function connect() {
 (async () => { await connect(); })();
 ```
 
+To rewrite this using `async/await`:
+1. The outer function must be preceded by an `async` statement
+1. Calls to asynchronous Promise-based functions must be preceded by `await` to ensure processing completes before the next command executes.
+
+
+
 ## Notes
 1. <a name="1"></a>The purpose of async/await functions is to simplify the behavior of using promises synchronously and to perform some behavior on a group of Promises. Just as Promises are similar to structured callbacks, async/await is similar to combining generators and promises.
 
