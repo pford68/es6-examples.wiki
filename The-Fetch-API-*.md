@@ -36,8 +36,12 @@ fetch('https://www.reddit.com/r/javascript/top/.json?limit=5')
 * Instead, `fetch()` can take a [Request object](#setting-the-http-method) to configure the request (e.g., setting the HTTP method).
 
 #### The Request constructor 
-* Takes a URL for the first parameter.
+* Usually takes a URL for the first parameter.
 * Takes a simple object for setting request properties, as the second parameter.
+* In addition, you can create a new request from an old one to tweak it for a different use case. For example, you can create a POST request from a GET request to the same resource. Here’s an example:
+   ```javascript
+   const postReq = new Request(request, { method: 'POST' });
+   ```
 
 ### Works with `async/await`
 ```javascript
