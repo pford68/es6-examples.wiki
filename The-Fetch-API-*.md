@@ -68,6 +68,8 @@ fetchTopFive('javascript');
 
 ## References
 * https://www.sitepoint.com/introduction-to-the-fetch-api/
+* https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+* https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch
 
 
 ## Related
