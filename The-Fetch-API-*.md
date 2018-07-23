@@ -33,7 +33,7 @@ fetch('https://www.reddit.com/r/javascript/top/.json?limit=5')
 
 ### Parameters
 * `fetch()` can take the URL string as the sole parameter for simple GET requests.
-* Optionally, `fetch()` can take a Request object to configure the request (e.g., setting the HTTP method).
+* Instead, `fetch()` can take a Request object to configure the request (e.g., setting the HTTP method).
 
 #### The Request constructor 
 * Takes a URL for the first parameter.
