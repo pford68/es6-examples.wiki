@@ -335,4 +335,4 @@ TBD:  see https://www.sitepoint.com/promises-in-javascript-unit-tests-the-defini
 1. <a name="indeterminate"></a>https://www.sitepoint.com/deeper-dive-javascript-promises/
 
 ## Related
-* [Async/Await](#async-and-await)
+* [Async/Await](async-and-await)
