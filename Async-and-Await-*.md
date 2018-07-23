@@ -45,6 +45,11 @@ function connect() {
 })();
 ```
 
+To rewrite this using `async/await`:
+1. The outer function must be preceded by an `async` statement
+1. Calls to asynchronous Promise-based functions must be preceded by `await` to ensure processing completes before the next command executes.
+
+
 ### Async rewrite
 ```javascript
 async function connect() {
@@ -68,10 +73,6 @@ async function connect() {
 // run connect (self-executing async function)
 (async () => { await connect(); })();
 ```
-
-To rewrite this using `async/await`:
-1. The outer function must be preceded by an `async` statement
-1. Calls to asynchronous Promise-based functions must be preceded by `await` to ensure processing completes before the next command executes.
 
 
 
