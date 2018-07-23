@@ -89,9 +89,55 @@ async function connect() {
 * `Promise.all()` is more efficient than using a series of unrelated `await` commands.
 
 
+## Asynchronous Awaits in Synchronous Loops
+The following will not work:
+
+```javascript
+async function process(array) {
+  for (let i of array) {
+    await doSomething(i);
+  }
+}
+
+
+async function process(array) {
+  array.forEach(async i => {
+    await doSomething(i);
+  });
+}
+```
+
+The loops themselves remain synchronous and will always complete before their inner asynchronous operations.
+
+ES2018 introduces asynchronous iterators, which are just like regular iterators except the next() method returns a Promise. Therefore, the await keyword can be used with for … of loops to run asynchronous operations in series. for example:
+
+```
+async function process(array) {
+  for await (let i of array) {
+    doSomething(i);
+  }
+}
+```
+
+However, until asynchronous iterators are implemented, it’s possibly best to map array items to an async function and run them with Promise.all(). For example:
+
+```javascript
+const
+  todo = ['a', 'b', 'c'],
+  alltodo = todo.map(async (v, i) => {
+    console.log('iteration', i);
+    await processSomething(v);
+});
+
+await Promise.all(alltodo);
+```
+
+This has the benefit of running tasks in parallel, but it’s not possible to pass the result of one iteration to another, and mapping large arrays could be computationally expensive.
+
+
+
 ## Notes
 1. <a name="1"></a>The purpose of async/await functions is to simplify the behavior of using promises synchronously and to perform some behavior on a group of Promises. Just as Promises are similar to structured callbacks, async/await is similar to combining generators and promises.
-
 
 
 ## References
