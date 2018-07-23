@@ -17,6 +17,10 @@ async function name([param[, param[, ... param]]]) {
 }
 ```
 
+### Return value
+A Promise which will be resolved with the value returned by the async function, or rejected with an uncaught exception thrown from within the async function.
+
+
 ### Promise Example
 ```javascript
 function connect() {
