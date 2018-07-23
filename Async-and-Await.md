@@ -19,52 +19,28 @@ async function name([param[, param[, ... param]]]) {
 
 ### Promise Example
 ```javascript
-Consider the Promise-based example below:
-
-function connect() {
-
-  return new Promise((resolve, reject) => {
-
-    asyncDBconnect('http://localhost:1234')
-      .then(asyncGetSession)
-      .then(asyncGetUser)
-      .then(asyncLogAccess)
-      .then(result => resolve(result))
-      .catch(err => reject(err))
-
-  });
+function getProcessedData(url) {
+  return downloadData(url) // returns a promise
+    .catch(e => {
+      return downloadFallbackData(url)  // returns a promise
+    })
+    .then(v => {
+      return processDataInWorker(v); // returns a promise
+    });
 }
-
-// run connect (self-executing function)
-(() => {
-  connect();
-    .then(result => console.log(result))
-    .catch(err => console.log(err))
-})();
 ```
 
 ### Async rewrite
 ```javascript
-async function connect() {
-
+async function getProcessedData(url) {
+  let v;
   try {
-    const
-      connection = await asyncDBconnect('http://localhost:1234'),
-      session = await asyncGetSession(connection),
-      user = await asyncGetUser(session),
-      log = await asyncLogAccess(user);
-
-    return log;
+    v = await downloadData(url); 
+  } catch(e) {
+    v = await downloadFallbackData(url);
   }
-  catch (e) {
-    console.log('error', err);
-    return null;
-  }
-
+  return processDataInWorker(v);
 }
-
-// run connect (self-executing async function)
-(async () => { await connect(); })();
 ```
 
 ## References
