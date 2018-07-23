@@ -1,5 +1,6 @@
 ## Contents
 * [Description](#description)
+* [Syntax](#syntax)
 * [Error Handling](#error-handling)
 * [Setting the HTTP Method](#setting-the-http-method)
    * [POST requests](#post-requests)
