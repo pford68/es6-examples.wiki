@@ -124,7 +124,7 @@ The loops themselves remain synchronous and will always complete before their in
 
 ES2018 introduces asynchronous iterators, which are just like regular iterators except the next() method returns a Promise. Therefore, the await keyword can be used with for … of loops to run asynchronous operations in series. for example:
 
-```
+```javascript
 async function process(array) {
   for await (let i of array) {
     doSomething(i);
