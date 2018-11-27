@@ -17,7 +17,7 @@
 * The `aysnc/await` syntax looks like synchronous code, thus is easier to read.  But behind the scenes it works just like Promises.  
   * So code marked `await` inside the `async` function will wait for Promise resolution, and the execution inside the function will pause.
   * But code outside the `async` function will proceed.
-* For asynchronous functions that want to run in parallel, use `Promise.all()` insstead.
+* For asynchronous functions that want to run in parallel, use `Promise.all()` instead.
 
 
 ## Description
