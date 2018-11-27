@@ -17,6 +17,8 @@
 * The `aysnc/await` syntax looks like synchronous code, thus is easier to read.  But behind the scenes it works just like Promises.  
   * So code marked `await` inside the `async` function will wait for Promise resolution, and the execution inside the function will pause.
   * But code outside the `async` function will proceed.
+* For asynchronous functions that want to run in parallel, use `Promise.all()` insstead.
+
 
 ## Description
 Promises can be daunting, so ES2017 introduced async and await. While it may only be syntactical sugar, it makes Promises far sweeter, and you can avoid `.then()` chains altogether.[<sup>1</sup>](#1)
