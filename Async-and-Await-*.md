@@ -13,6 +13,10 @@
 ## Description
 Promises can be daunting, so ES2017 introduced async and await. While it may only be syntactical sugar, it makes Promises far sweeter, and you can avoid `.then()` chains altogether.[<sup>1</sup>](#1)
 
+* `async` is used to **declare** an asynchronous function.
+* `await` is used when you **invoke** an asynchronous function.  
+  * But it can only be used within another asynchronous function.
+
 ### The `async` keyword
 The `async` function declaration defines an asynchronous function, which returns an `AsyncFunction` object. An asynchronous function is a function which operates asynchronously via the event loop, using an implicit `Promise` to return its result. But the syntax and structure of your code using async functions is much more like using standard synchronous functions.
 
