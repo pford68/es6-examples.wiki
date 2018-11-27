@@ -26,7 +26,7 @@ Remember, the `await` keyword is only valid inside async functions. If you use i
 
 ```javascript
 async function name([param[, param[, ... param]]]) {
-   statements
+   [statements...]
 }
 ```
 
