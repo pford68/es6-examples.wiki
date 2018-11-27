@@ -25,7 +25,7 @@ To convert ES6 to usable JavaScript, use the Babelify transform with Browserify.
 }      
 ```
 
-* If you configure babel in `.babelrc`, babeilify needs no other configuration in gulp files:[1](#babelify)
+* If you configure babel in `.babelrc`, babeilify needs no other configuration in gulp files:[<sup>1</sup>](#babelify)
 
    ```javascript
    bundler = watchify(browserify(opts), {poll: true})
