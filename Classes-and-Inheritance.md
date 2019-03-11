@@ -57,7 +57,7 @@ class name [extends] {
    * This restriction applies only to class declarations, not to class expressions.
 
 #### Hoisting
-An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError[1](#classes-declare-only-once):
+An important difference between function declarations and class declarations is that function declarations are hoisted and **class declarations are not**. You first need to declare your class and then access it, otherwise code like the following will throw a ReferenceError<sup>[1](#classes-declare-only-once)</sup>:
 
 ```javascript
 var p = new Polygon(); // ReferenceError
@@ -68,7 +68,7 @@ class Polygon {}
 In other words, you must declare a class before you can access it.
 
 ### Class Expressions
-Similar to function expressions, class expressions **can be named or unnamed**. If named, the name of the class is local to the class body only. Again, JavaScript classes are using prototype-based inheritance.[3](#classes-prototype-based)
+Similar to function expressions, class expressions **can be named or unnamed**. If named, the name of the class is local to the class body only. Again, JavaScript classes are using prototype-based inheritance.<sup>[2](#classes-prototype-based)</sup>
 
 Syntax:
 ```javascript
@@ -121,7 +121,7 @@ The constructor method is a special method for creating and initializing an obje
 * Constructors **cannot be overloaded**.
 * A constructor can use the ``super`` keyword to call the constructor of a parent class.
    * ``super`` can be used only in constructors.
-   * If ``super`` is used, it must be called before ``this`` is used.[2](#call-super-first)
+   * If ``super`` is used, it must be called before ``this`` is used.<sup>[3](#call-super-first)</sup>
 * If you don't specify a constructor method, a default constructor is used.
 
 
@@ -155,7 +155,7 @@ As of March 2019, JavaScript classes still have no `private` methods.  The worka
 
 
 ## Static Methods
-Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.[4](#boxing)
+Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.<sup>[5](#boxing)</sup>
 
 Syntax:
 ```javascript
@@ -163,7 +163,7 @@ static methodName() { ... }
 ```
 
 #### Calling static methods other static methods
-In order to call a static method within another static method of the same class, **you can use** the ``this`` keyword.[5](#static-this)
+In order to call a static method within another static method of the same class, **you can use** the ``this`` keyword.<sup>[6](#static-this)</sup>
 
 ```javascript
 class StaticMethodCall {
