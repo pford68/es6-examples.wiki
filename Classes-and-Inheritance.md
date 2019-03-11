@@ -5,6 +5,7 @@
   * [Class Expressions](#class-expressions)
 * [Constructors](#constructors)
   * [Default Constructors](#default-constructors)
+* [Private Methods](#private-methods)
 * [Static Methods](#static-methods)
 * [Subclasses](#subclasses)
 * [References](#references)
