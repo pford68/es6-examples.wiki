@@ -149,6 +149,9 @@ constructor(...args) {
 }
 ````
 
+## No `private` methods
+As of March 2019, JavaScript classes still have no `private` methods.  The workarounds for this are the same as before classes.
+
 
 ## Static Methods
 Declared with the ``static`` keyword.  Static methods are called without instantiating their class and are also not callable when the class is instantiated. Static methods are often used to create utility functions for an application.[4](#boxing)
@@ -254,6 +257,8 @@ class myDate extends Date {
 1. <a name="classes-declare-only-once"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
 1. <a name="call-super-first"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class
 1. <a name="classes-prototype-based"></a>https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/class
+1. <a name="private"></a>[ES5 to ESNext — here’s every feature added to JavaScript since 2015](https://tinyurl.com/y4fszh3s)
+   > JavaScript does not have a built-in way to define private or protected methods.
 1. <a name="boxing"></a>Boxing with prototype and static methods
 
     When a static or prototype method is not called through an object or is called with "this" as Boolean, string, number, undefined or null, then the ``this`` value would be undefined inside the called function. Autoboxing will not occur. The behaviour will be same even if we write the code in non strict mode.
