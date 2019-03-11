@@ -5,7 +5,7 @@
   * [Class Expressions](#class-expressions)
 * [Constructors](#constructors)
   * [Default Constructors](#default-constructors)
-* [Private Methods](#private-methods)
+* [No Private Methods](#no-private-methods)
 * [Static Methods](#static-methods)
 * [Subclasses](#subclasses)
 * [References](#references)
@@ -151,7 +151,7 @@ constructor(...args) {
 ````
 
 ## No `private` methods
-As of March 2019, JavaScript classes still have no `private` methods.  The workarounds for this are the same as before classes.
+As of March 2019, JavaScript classes still have no `private` methods.  The workarounds for this are the same as before classes<sup>[4](#private)</sup>.
 
 
 ## Static Methods
