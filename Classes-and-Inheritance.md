@@ -80,7 +80,8 @@ var MyClass = class [className] [extends] {
 * With class expressions, you are able to omit the class name ("binding identifier"), which you can't with class statements. 
 * Class expressions allow you to redefine/re-declare classes and don't throw any type errors like class declaration. 
 * The constructor property is optional. 
-* And, typeof the classes generated using this keyword will always be "functions".
+* The `typeof` the **classes** generated using this keyword will always be "function".
+   * The `typeof` for any instance of the class will be "object."
 * As with class statements, the class body of class expressions is executed in strict mode.
 
 This is just a simple anonymous class expression which you can refer to using the variable "Foo".
